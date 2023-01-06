@@ -86,7 +86,7 @@ Set **Class Token**. This is the initializer for your token. If you are training
 Set **Instance Prompt** to `[filewords]`.  
 Set **Token Prompt** to `[filewords]`.  
 ### Image Generation
-Set **Class Images Per Instance Image** to 5.  
+Set **Class Images Per Instance Image** to `5`.  
 
 If you are training multiple concepts, repeat these steps on the other Concept tabs with different tokens.  
 

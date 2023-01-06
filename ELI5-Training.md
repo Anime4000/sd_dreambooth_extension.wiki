@@ -68,7 +68,7 @@ Set **Save Preview(s) Frequency (Epochs)** to `0`.
 Set **Learning Rate** to `1e-6`.  
 ### Advanced
 Check **Use EMA**.  
-Set **Step Ratio of Text Encoder Training** to `0.20` if you are training a style, or `0.50` if you are training a subject.  
+Set **Step Ratio of Text Encoder Training** to `0.20` if you are training a style, or `0.65` if you are training a subject.  
 
 ## Concepts tab
 **DO NOT** hit training wizard on this tab.  

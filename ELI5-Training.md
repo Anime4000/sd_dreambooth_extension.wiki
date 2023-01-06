@@ -84,7 +84,7 @@ Set **Instance Token**. This will be the keyword you use in prompts after comple
 Set **Class Token**. This is the initializer for your token. If you are training on pictures of your dog, you would put `dog` or `photo of dog` if they're all photos.
 ### Prompts
 Set **Instance Prompt** to `[filewords]`.  
-Set **Token Prompt** to `[filewords]`.  
+Set **Class Prompt** to `[filewords]`.  
 ### Image Generation
 Set **Class Images Per Instance Image** to `5`.  
 

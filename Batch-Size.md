@@ -27,7 +27,7 @@ your only batch options are
 | 77            | 1             | 77            |
 
 
-# Batch size suggestion
+# Batch size suggestions
 If speed is the main focus and VRAM is plenty, go for the highest batch size you are able to run(leaving no remainder).<BR>
 ## High Batch Size
 Training at high batch sizes (or equivalent) will produce a training that assimilates the features of the instance images more deeply.<BR>

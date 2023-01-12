@@ -11,11 +11,14 @@
 
 * [[All settings explained|Settings]]
 * [[API|API]]
+* [[Batch Size|Batch-Size]]
+* [[Gradient Accumulation|Batch-Size#grad-accumulation]]
 
 **Troubleshooting**
 * [[Out of memory|Troubleshooting#OOM]]
 * [[Overtrain|Troubleshooting#Overtraining]]
 * [[Debugging|Debugging]]
+* [[Optimal Batch Size|Batch-Size#batch-size-suggestions]]
 
 **Changelog of main revisions**
 

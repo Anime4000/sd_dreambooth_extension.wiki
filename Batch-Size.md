@@ -32,7 +32,7 @@ If speed is the main focus and VRAM is plenty, go for the highest batch size you
 ## High Batch Size
 Training at high batch sizes (or equivalent) will produce a training that assimilates the features of the instance images more deeply.<BR>
 This is good for style but might results on weird generations.<BR>
-`elephant at equivalent batch size 150(15*10) trained at 1.5e-4 (NO TENC)`<BR>
+`elephant at equivalent batch size 150(15*10) trained at 1.5e-4 (NO TENC)(150 captioned images, no class images used)`<BR>
 ![image](https://user-images.githubusercontent.com/120954436/212149296-77009994-63a4-4c1e-8e2c-c03e4f69e523.png)<BR>
 ## Low Batch Size
 Low batch size (or equivalent) will produce images that usually maintain a higher integrity.<BR>

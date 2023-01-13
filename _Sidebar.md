@@ -19,6 +19,7 @@
 * [[Overtrain|Troubleshooting#Overtraining]]
 * [[Debugging|Debugging]]
 * [[Optimal Batch Size|Batch-Size#batch-size-suggestions]]
+* [[Commits Hall of Fame|Commits-Hall-of-Fame]]
 
 **Changelog of main revisions**
 

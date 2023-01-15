@@ -26,6 +26,9 @@
 
 *1*. May run, but training results are deformed.  
 
+### Potentially related issues
+1. TimDettmers/bitsandbytes#121
+
 ## Diffusers
 **(Standard)** ✅ 0.10.2  
 *1*❌ 0.11.1

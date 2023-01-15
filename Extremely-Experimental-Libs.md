@@ -1,7 +1,7 @@
 # ⚠️Warning⚠️: Not Officially Supported! Do not open issues if you are using a modified library configuration.
-✅ Working
-⚠️ Usable, but with issues
-❌ Broken
+✅ Working  
+⚠️ Usable, but with issues  
+❌ Broken  
 
 ## Torch
 **(Standard)** ✅ torch-1.12.1+cu116  

@@ -13,6 +13,8 @@
 * [[API|API]]
 * [[Batch Size|Batch-Size]]
 * [[Gradient Accumulation|Batch-Size#grad-accumulation]]
+* [[Bucketing|Bucketing]]
+* [[Captioning|Captioning]]
 
 **Troubleshooting**
 * [[Out of memory|Troubleshooting#OOM]]

@@ -27,7 +27,7 @@ The most important step - the other settings do not matter if you have bad datas
 - Variety - If you are training a person, more background/lighting/clothing/facial expression/pose variations are better
 ### What makes bad training images?
 - Low resolution - Do not upscale training images or use images with visible compression.
-- Bad cropping - if your inputs are close-ups, the model outputs will be close up
+- Bad cropping - if your inputs are close-ups, the model outputs will be close-ups
 - Multiple subjects
 - Duplicates or high similarity
 - Images where the subject is not the main focus

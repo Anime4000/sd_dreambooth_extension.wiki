@@ -27,7 +27,7 @@ It also adds several other features, including training multiple concepts simult
 **Troubleshooting**
 * [[Out of memory|Troubleshooting#OOM]]
 * [[Overtrain|Troubleshooting#Overtraining]]
-* [[Debugging|Debugging]]
+* [[Debugging|Troubleshooting#Debugging]]
 * [[Optimal Batch Size|Batch-Size#batch-size-suggestions]]
 
 **Changelog of main revisions**

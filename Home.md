@@ -1,6 +1,6 @@
 ## ⚠️Warning⚠️
 
-The main branch is akin to a beta release, expect bugs. Any other branches are early alpha and may break core features. Please be patient and descriptive when creating issues or requesting help in the [Discord](https://discord.gg/rA5dCV9r).
+The main branch is akin to a beta release, expect bugs. Any other branches are early alpha and may break core features. Please be patient and descriptive when creating issues or requesting help in the [Discord](https://discord.gg/pdh69hs8cX).
 
 ## SD Dreambooth Extension
 

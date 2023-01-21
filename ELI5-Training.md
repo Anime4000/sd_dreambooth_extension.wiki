@@ -86,7 +86,7 @@ Set **Instance Token**. This will be the keyword you use in prompts after comple
 `timwalz` - okay. Combining first and last will give a more unique string than just a first name and is still easy to remember.  
 `ohwx` - great. Taken from the bottom of [this list](https://github.com/2kpr/dreambooth-tokens/blob/main/all_single_tokens_to_4_characters.txt). Totally unique, but hard to remember. But if you don't use it, you will regret it.
 
-Set **Class Token**. This is the initializer for your token. If you are training on pictures of your dog, you would put `dog` or `photo of dog` if they're all photos.
+Set **Class Token**. This is the initializer for your token. If you are training on pictures of your dog, you would put `dog`.
 ### Prompts
 Set **Instance Prompt** to `[filewords]`.  
 Set **Class Prompt** to `[filewords]`.

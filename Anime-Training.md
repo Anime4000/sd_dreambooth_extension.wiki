@@ -28,7 +28,7 @@ Similar to [ELI5 Training](ELI5-Training#1-create-a-dataset) with different twea
 * **Clear and Clean** <sup>Waifu must be alone without other character in the frame</sup>
 * **Diversity** <sup>All waifu activity, location, different background, face expression, `from` `above`, `below`, `side`, `behind` `...`</sup>
 * **Uncomplicated** <sup>Avoid rare expression, wearing a mask, glitched, blurry, ...</sup>
-* **Too Close** <sup>Too many close-up will make txt2img more close-up, losing it's diversity</sup>
+* **Less Close-up** <sup>Too many close-up will make txt2img more close-up, losing it's diversity</sup>
 
 ### Bad Source
 * **Wrong Aspect Ratio** <sup>Your waifu getting squeezed*

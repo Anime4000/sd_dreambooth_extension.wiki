@@ -24,19 +24,19 @@ Similar to [ELI5 Training](ELI5-Training#1-create-a-dataset) with different twea
 
 ## Source Image
 ### Good Source
-* **Sharp and High Resolution** - *Picture will be down-scaled to 512x512 pixel*
-* **Clear and Clean** - *Waifu must be alone without other character in the frame*
-* **Diversity** - *All waifu activity, location, different background, face expression, `from` `above`, `below`, `side`, `behind` `...`*
-* **Uncomplicated** - *Avoid rare expression, wearing a mask, glitched, blurry, ...*
-* **Too Close** - *Too many close-up will make txt2img more close-up, losing it's diversity*
+* **Sharp and High Resolution** <sup>Picture will be down-scaled to 512x512 pixel</sup>
+* **Clear and Clean** <sup>Waifu must be alone without other character in the frame</sup>
+* **Diversity** <sup>All waifu activity, location, different background, face expression, `from` `above`, `below`, `side`, `behind` `...`</sup>
+* **Uncomplicated** <sup>Avoid rare expression, wearing a mask, glitched, blurry, ...</sup>
+* **Too Close** <sup>Too many close-up will make txt2img more close-up, losing it's diversity</sup>
 
 ### Bad Source
-* **Wrong Aspect Ratio** - *Your waifu getting squeezed*
-* **Low Light/Too Bright** - *It's advisable to avoid low light (dungeon, underworld) or bright (lens flare, god rays over character face)*
-* **Indistinguishable** - *Repeated frame, same background, same angle*
-* **Multiple Character** - *Other dude getting close to your waifu that can't be crop away*
-* **Background Waifu** - *Your waifu is not main focus and blurred, behind another*
-* **Text** - *Having text inside, subtitle, dialog. Try minimise/less of this*
+* **Wrong Aspect Ratio** <sup>Your waifu getting squeezed*
+* **Low Light/Too Bright** <sup>It's advisable to avoid low light (dungeon, underworld) or bright (lens flare, god rays over character face)</sup>
+* **Indistinguishable** <sup>Repeated frame, same background, same angle</sup>
+* **Multiple Character** <sup>Other dude getting close to your waifu that can't be crop away</sup>
+* **Background Waifu** <sup>Your waifu is not main focus and blurred, behind another</sup>
+* **Text** <sup>Having text inside, subtitle, dialog. Try minimise/less of this</sup>
 
 Think of Dreambooth as an employee that is learning from your dataset. Don't give it too complex of tasks or it can result in incomplete training (under-trained), errors and glitches in the training (over-trained), or the model becoming too specific to your dataset and not generalizing well to new data (over-fitting).
 
@@ -55,7 +55,7 @@ Upscaled picture must be download scale!
 4. Making it look sharp
 
 Use [XnConvert](https://www.xnview.com/en/xnconvert/#downloads) to properly downscale at highest quality. Do not mix Wide and Portrait in the input files, process Wide or Portrait first...
-1. Add action > Image > Resize
+1. `Add action` > `Image` > `Resize`
 2. Enlarge/Reduce: `Always`
 3. Resample: `Lanczos2` (like 8x anti-aliasing)
 

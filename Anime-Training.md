@@ -100,13 +100,16 @@ Look around, find what is most common dress that your waifu is wearing and use i
 ![tag](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth_tag.png)
 
 ### Face Expression
-This optional, if you want keep dataset face expression, append the tag: `gotou hitori, school uniform, frown`
+This optional, if you want keep dataset face expression, append the tag:<br>
+`gotou hitori, school uniform, frown`
 
 ### Camera Angle
-This optional, but can help A.I. understand the angle of the dataset, append the tag: `gotou hitori, school uniform, smile, from side`
+This optional, but can help A.I. understand the angle of the dataset, append the tag:<br>
+`gotou hitori, school uniform, smile, from side`
 
 ### Activity
-This optional, if your base model is having bad `finger`, describe it and append the tag: `gotou hitori, school uniform, sad, facing viewer, holding phone`
+This optional, if your base model is having bad `finger`, describe it and append the tag:<br>
+`gotou hitori, school uniform, sad, facing viewer, holding phone`
 
 ## Dataset Tag Editor
 Use Dataset Tag Editor to speed up tagging process, first step to add character name `gotou hitori`<br>
@@ -134,7 +137,7 @@ Once you satisfy with your tag, can begin training of your favorite waifu!
 1. Set a **Name**
 2. Choose *Source Checkpoint* (example: `Anything-V3.0-pruned.ckpt`)
 3. Optional: ☑ `Extract EMA Weights`
-4. Click Model
+4. Click **Create Model**
 
 ## Settings
 ### Basic

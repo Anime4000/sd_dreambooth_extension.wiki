@@ -147,8 +147,8 @@ Once you satisfy with your tag, can begin training of your favorite waifu!
 
 #### Batching
 1. Batch Size: `2`
-2. Gradient Accumulation Steps: `2`
-*If you have more VRAM >10GB, increase both can speed up your training!*
+2. Gradient Accumulation Steps: `2`<br>
+*If you have more VRAM >10GB, increase both value can speed up your training!*
 
 #### Learning Rate
 Leave it default

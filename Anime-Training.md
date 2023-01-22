@@ -6,6 +6,7 @@ In this wiki, show basic steps how to train your own anime `waifu`,
 1. Windows 10/11
 2. Stable Diffusion WebUI (AUTOMATIC1111)
 3. Dreambooth Extension
+4. [Dataset Tag Editor](https://github.com/toshiaki1729/stable-diffusion-webui-dataset-tag-editor)
 
 ## Hardware
 1. Decent multi-core CPU (High GHz 4-core minimum)
@@ -44,6 +45,7 @@ Check every picture manually make sure picture fall into **Good Source** categor
 
 ## Upscale
 If your source from a screenshot, or low resolution JPEG, you need upscale it first to reduce compression artifacts, using build-in upscaler at **Extra** tab inside Stable Diffusion WebUI, and choose **R-ESRGAN 4x+ Anime6B** at `2.5`
+![SDWebUI_ExtraTab.PNG](https://github.com/Anime4000/anime4000.github.io/raw/master/images/SDWebUI_ExtraTab.PNG)
 
 ## Downscale
 Upscaled picture must be download scale!
@@ -51,3 +53,33 @@ Upscaled picture must be download scale!
 2. Reduce art line thickness
 3. Eliminate compression artifact
 4. Making it look sharp
+
+Use [XnConvert](https://www.xnview.com/en/xnconvert/#downloads) to properly downscale at highest quality. Do not mix Wide and Portrait in the input files, process Wide or Portrait first...
+1. Add action > Image > Resize
+2. Enlarge/Reduce: `Always`
+3. Resample: `Lanczos2` (high
+
+### Wide Screen
+1. Mode: `Height`
+![Wide](https://github.com/Anime4000/anime4000.github.io/raw/master/images/XnConvert%20CropH.png)
+
+### Portrait
+1. Mode: `Width`
+![Height](https://github.com/Anime4000/anime4000.github.io/raw/master/images/XnConvert%20CropW.png)
+
+## Crop
+After down scale to 512 pixel width or height. Upload to [BIRME](https://www.birme.net/?target_width=512&target_height=512) and crop to your subject, if unrelated character in crop area, remove it!
+
+### NOTE
+BIRME downscale using **Nearest Neighbor Algorithm** will cause your picture no longer anti-aliased, always downscale with XnConvert!: 
+![XnConvert vs BRIME](https://github.com/Anime4000/anime4000.github.io/raw/master/images/XnConvertVsBRIME.png)
+
+### Good Cropping
+Waifu is focused and blur background<br>
+![other char background blured](https://github.com/Anime4000/anime4000.github.io/raw/master/images/BIRME_OK1.png)
+
+### Acceptable
+![OK MAYBE](https://github.com/Anime4000/anime4000.github.io/blob/master/images/BIRME_OK2.png) ![50-50](https://github.com/Anime4000/anime4000.github.io/raw/master/images/BIRME_OK3.png)
+
+### NO!
+![visible eye](https://github.com/Anime4000/anime4000.github.io/raw/master/images/BIRME_NO1.png) ![another char in frame](https://github.com/Anime4000/anime4000.github.io/raw/master/images/BIRME_NO2.png)

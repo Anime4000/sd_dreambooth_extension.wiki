@@ -8,7 +8,7 @@ In this wiki, show basic steps how to train your own anime `waifu`,
 3. Dreambooth Extension
 
 ## Hardware
-1. Decent multi-core CPU
+1. Decent multi-core CPU (High GHz 4-core minimum)
 2. 16GB RAM
 3. Modern Nvidia GPU
 4. 10GB VRAM
@@ -16,7 +16,38 @@ In this wiki, show basic steps how to train your own anime `waifu`,
 # Limitation
 ![Nvidia TurboCache](https://upload.wikimedia.org/wikipedia/en/c/c6/Turbocache.jpg)
 
-Dreambooth training is very memory intensive, Linux missing support Nvidia `TurboCache` where using System RAM as framebuffer meanwhile CUDA able to use 100% of VRAM. Must use Microsoft Windows for this purpose.
+Dreambooth training requires a lot of memory. Linux does not support using a technology called [Nvidia TurboCache](https://en.wikipedia.org/wiki/TurboCache), which allows using system RAM as a memory buffer for graphics. However, CUDA (a technology for programming graphics processing units) is able to use 100% of the VRAM (video memory).
 
 # Dataset
-Similar to [ELI5 Training](ELI5-Training) with different tweaks
+Similar to [ELI5 Training](ELI5-Training#1-create-a-dataset) with different tweaks
+
+## Source Image
+### Good Source
+* **Sharp and High Resolution** - *Picture will be down-scaled to 512x512 pixel*
+* **Clear and Clean** - *Waifu must be alone without other character in the frame*
+* **Diversity** - *All waifu activity, location, different background, face expression, `from` `above`, `below`, `side`, `behind` `...`*
+* **Uncomplicated** - *Avoid rare expression, wearing a mask, glitched, blurry, ...*
+* **Too Close** - *Too many close-up will make txt2img more close-up, losing it's diversity*
+
+### Bad Source
+* **Wrong Aspect Ratio** - *Your waifu getting squeezed*
+* **Low Light/Too Bright** - *It's advisable to avoid low light (dungeon, underworld) or bright (lens flare, god rays over character face)*
+* **Indistinguishable** - *Repeated frame, same background, same angle*
+* **Multiple Character** - *Other dude getting close to your waifu that can't be crop away*
+* **Background Waifu** - *Your waifu is not main focus and blurred, behind another*
+* **Text** - *Having text inside, subtitle, dialog. Try minimise/less of this*
+
+Think of Dreambooth as an employee that is learning from your dataset. Don't give it too complex of tasks or it can result in incomplete training (under-trained), errors and glitches in the training (over-trained), or the model becoming too specific to your dataset and not generalizing well to new data (over-fitting).
+
+# Preprocess
+Check every picture manually make sure picture fall into **Good Source** category.
+
+## Upscale
+If your source from a screenshot, or low resolution JPEG, you need upscale it first to reduce compression artifacts, using build-in upscaler at **Extra** tab inside Stable Diffusion WebUI, and choose **R-ESRGAN 4x+ Anime6B** at `2.5`
+
+## Downscale
+Upscaled picture must be download scale!
+1. Hide bad upscale
+2. Reduce art line thickness
+3. Eliminate compression artifact
+4. Making it look sharp

@@ -125,3 +125,67 @@ Now, manually identify your waifu via **Edit Caption of Selected Image**, if wai
 ### Save Tagging
 After you done, click **Save all changes** Each picture will have text file along side:<br>
 ![FileExplorer](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dataset%20gotou%20hitori.png)
+
+# Training
+Once you satisfy with your tag, can begin training of your favorite waifu!
+
+## Create Model
+![DB Create Model](https://github.com/Anime4000/anime4000.github.io/raw/master/images/DB_CreateModel.PNG)
+1. Set a **Name**
+2. Choose *Source Checkpoint* (example: `Anything-V3.0-pruned.ckpt`)
+3. Optional: ☑ `Extract EMA Weights`
+4. Click Model
+
+## Settings
+### Basic
+#### Intervals
+1. Save Model Frequency (Epochs): `0`
+2. Save Preview(s) Frequency (Epochs): `0`
+
+#### Batching
+1. Batch Size: `2`
+2. Gradient Accumulation Steps: `2`
+*If you have more VRAM >10GB, increase both can speed up your training!*
+
+#### Learning Rate
+Leave it default
+
+#### Image Processing
+1. Sanity Sample Prompt: `masterpiece, best quality, 1girl`
+
+### Advanced
+#### Tuning
+1. ☑ Use 8bit Adam
+2. Mixed Precision: `fp16`
+3. Memory Attention: `xformers`
+4. Step Ratio of Text Encoder Training: `0`
+5. Optional: AdamW Weight Decay: `0.009` <sup>depending how complex is your waifu, set to zero will make A.I. learn closely but bad job at re-drawing (over-fitting)</sup>
+
+## Concepts
+### Directories
+1. Dataset Directory: `X:\path\to\your\dataset`
+### Prompts
+1. Instance Prompt: `[filewords]`
+2. Class Prompt: `[filewords]` <sup>Optional</sup>
+2. Sample Image Prompt: `masterpiece, best quality, 1girl, [filewords]`
+3. Classification Image Negative Prompt: `lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name`
+4. Sample Negative Prompt: `lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name`
+
+## Image Generation
+1. Class Images Per Instance Image: `0` <sup>Value `10` is good balance to counter over-training and over-fitting</sup>
+2. Classification CFG Scale: `12` <sup>Most anime model using CFG 12, why not.</sup>
+3. Sample Seed: `420420` <sup>Can be any number, useful to track sample results</sup>
+4. Sample CFG Scale: `12` <sup>Same reasons</sup>
+
+Add more concepts with same value.
+
+## Savings (optional)
+* ☑ Save in .safetensors format <sup>if you plan to share with internet</sup>
+* ☑ Half Model <sup>Model in 2GB size, this might help to reduce your SSD write life-time</sup>
+
+# Start Training!
+Click **Save Settings** button first!, then click **Train**
+
+Once training is complete, it will produce a report and sanity check, can start trying.
+![DB Train Done](https://github.com/Anime4000/anime4000.github.io/raw/master/images/DB_TrainComp.PNG)
+

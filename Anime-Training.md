@@ -44,7 +44,7 @@ Think of Dreambooth as an employee that is learning from your dataset. Don't giv
 Check every picture manually make sure picture fall into **Good Source** category.
 
 ## Upscale
-If your source from a screenshot, or low resolution JPEG, you need upscale it first to reduce compression artifacts, using build-in upscaler at **Extra** tab inside Stable Diffusion WebUI, and choose **R-ESRGAN 4x+ Anime6B** at `2.5`
+If your source from a screenshot, or low resolution JPEG, you need upscale it first to reduce compression artifacts, using build-in upscaler at **Extra** tab inside Stable Diffusion WebUI, and choose **R-ESRGAN 4x+ Anime6B** at `2.5`<br>
 ![SDWebUI_ExtraTab.PNG](https://github.com/Anime4000/anime4000.github.io/raw/master/images/SDWebUI_ExtraTab.PNG)
 
 ## Downscale
@@ -57,7 +57,7 @@ Upscaled picture must be download scale!
 Use [XnConvert](https://www.xnview.com/en/xnconvert/#downloads) to properly downscale at highest quality. Do not mix Wide and Portrait in the input files, process Wide or Portrait first...
 1. Add action > Image > Resize
 2. Enlarge/Reduce: `Always`
-3. Resample: `Lanczos2` (high
+3. Resample: `Lanczos2` (like 8x anti-aliasing)
 
 ### Wide Screen
 1. Mode: `Height`
@@ -79,7 +79,49 @@ Waifu is focused and blur background<br>
 ![other char background blured](https://github.com/Anime4000/anime4000.github.io/raw/master/images/BIRME_OK1.png)
 
 ### Acceptable
+Other character have < 5% in the crop area, try make this few in dataset<br>
 ![OK MAYBE](https://github.com/Anime4000/anime4000.github.io/blob/master/images/BIRME_OK2.png) ![50-50](https://github.com/Anime4000/anime4000.github.io/raw/master/images/BIRME_OK3.png)
 
 ### NO!
+Other character too visible in the crop area, avoid at all cost unless you hardworking and remove it<br>
 ![visible eye](https://github.com/Anime4000/anime4000.github.io/raw/master/images/BIRME_NO1.png) ![another char in frame](https://github.com/Anime4000/anime4000.github.io/raw/master/images/BIRME_NO2.png)
+
+# Tagging
+This very important step, you need describe each picture what is that, manual tagging is preferred, you can use automatic Deep Danbooru or Waifu Tagger, however automatic tagging can lead to false positive
+
+Also keep tag short as possible.
+
+Incremental tag method will be use.
+
+## Identify Your Waifu
+Look around, find what is most common dress that your waifu is wearing and use it as **default**
+
+## Example
+![tag](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth_tag.png)
+
+### Face Expression
+This optional, if you want keep dataset face expression, append the tag: `gotou hitori, school uniform, frown`
+
+### Camera Angle
+This optional, but can help A.I. understand the angle of the dataset, append the tag: `gotou hitori, school uniform, smile, from side`
+
+### Activity
+This optional, if your base model is having bad `finger`, describe it and append the tag: `gotou hitori, school uniform, sad, facing viewer, holding phone`
+
+## Dataset Tag Editor
+Use Dataset Tag Editor to speed up tagging process, first step to add character name `gotou hitori`<br>
+![DSTE](https://github.com/Anime4000/anime4000.github.io/raw/master/images/DatasetTagEditor1.png)
+
+For starting, load dataset, and go to
+1. **Batch edit caption**
+2. **Replace Text**
+3. **Entire Caption**
+4. **Search and Replace**
+
+All picture now has tag that you set!
+
+Now, manually identify your waifu via **Edit Caption of Selected Image**, if waifu wearing different than default dress, tell it! Face expression, activity, etc...
+
+### Save Tagging
+After you done, click **Save all changes** Each picture will have text file along side:<br>
+![FileExplorer](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dataset%20gotou%20hitori.png)

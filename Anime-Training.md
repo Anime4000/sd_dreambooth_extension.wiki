@@ -117,6 +117,9 @@ Also keep tag short as possible.
 
 Incremental tag method will be use.
 
+## Naming
+To systematically organize subject names for training files, it's important to arrange them in a consistent manner, such as starting with the **family name first.** This will make it easier for the Stable Diffusion algorithm to search for specific tokens inside UNET neural networks, and also ensure that the subjects are properly identified.
+
 ## Identify Your Waifu
 Look around, find what is most common dress that your waifu is wearing and use it as **default**
 
@@ -241,15 +244,15 @@ Training in stages can make the image generation process (txt2img) better by usi
 
 Since there is a limit on the amount of memory available (10GB VRAM), using LoRA Text Encoder first can help identify specific phrases and language patterns, and then using UNET in the second stage to apply these patterns to the desired subject.
 
-1. LoRA
-   * ☑ Use LoRA
-   * LoRA UNET Learning Rate: `0.0002` - `0.0005`
-   * LoRA Text Encoder Learning Rate: `0.0001`
-   * Step Ratio of Text Encoder Training: `0`
-   * Lora Weight: `0` - `0.5` (Saving > LoRA)
+### Stage 1: LoRA
+* ☑ Use LoRA
+* LoRA UNET Learning Rate: `0.0002` - `0.0005`
+* LoRA Text Encoder Learning Rate: `0.0001`
+* Step Ratio of Text Encoder Training: `0`
+* Lora Weight: `0` - `0.5` (Saving > LoRA)
 
-2. Stage 2: UNET
-   * ❌ Use LoRA
+### Stage 2: UNET
+* ❌ Use LoRA
 
 # Generate Ckpt
 To compile UNET and LoRA, do this step
@@ -261,3 +264,44 @@ To compile UNET and LoRA, do this step
 5. Click Generate Ckpt
 
 Before clicking **Save Settings**, adjust your desire **Lora Weight**
+
+# Multi Concepts
+As 2023/01 update, 4 concepts is supported, if you want to train own anime harem, there are way to do that...
+
+## Interleaving Dataset
+Combine all your waifu into single folder along side `.txt` file, arrange and rename like picture example above
+
+### Arrange Dataset
+You can rename this easily by using [Advanced Renamer](https://www.advancedrenamer.com/).
+
+![Folder](https://github.com/Anime4000/anime4000.github.io/raw/master/images/folder_name.PNG)<br>
+Before combine into one folder, make sure each anime waifu at own separate folder
+
+⚠ All each waifu must same amount of dataset in order interleaving to work, choose carefully.
+
+⚠ Art style must be consistence!
+
+#### Rename Rule 1
+![ARenamer1](https://github.com/Anime4000/anime4000.github.io/raw/master/images/arename_method1.png)<br>
+1. Add Method
+2. New Name
+3. New Name: `<Inc Nr:1>`
+
+#### Rename Rule 2
+![ARename2](https://github.com/Anime4000/anime4000.github.io/raw/master/images/arename_method2.png)<br>
+1. Add Method
+2. Renumber
+3. New Number (increse by 1 for each next waifu)
+4. Skip (how many waifu you have)
+5. Number Length (how many leading zero you have)
+
+### Rename It
+![ARename GUI](https://github.com/Anime4000/anime4000.github.io/raw/master/images/arename_gui1.png)
+
+Once you have setup proper rename rules, add dataset along side `.txt` file into, and click **Start batch**
+
+Proceed next waifu, New Number `2`, `3`, ...
+
+### Example Good Interleaved
+![DataSetInterleaving](https://github.com/Anime4000/anime4000.github.io/raw/master/images/DataSetInterleaving.png)
+

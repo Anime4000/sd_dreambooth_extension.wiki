@@ -311,7 +311,7 @@ If you plan to train your model in stages, it's best to start with the smaller p
 For 10GB VRAM user (RTX 3080), You can train Text Encoder first, then resume training without Text Encoder
 
 ### Stage 1: Text Encoder
-* Training Steps Per Image (Epochs): `25`
+* Training Steps Per Image (Epochs): `25` - `40`
 * ☑ Use EMA <sup>optional</sup>
 * ❌ Train UNET
 * Step Ratio of Text Encoder Training: `1`

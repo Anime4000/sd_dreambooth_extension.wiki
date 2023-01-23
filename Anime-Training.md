@@ -68,7 +68,7 @@ Use [XnConvert](https://www.xnview.com/en/xnconvert/#downloads) to properly down
 ![Height](https://github.com/Anime4000/anime4000.github.io/raw/master/images/XnConvert%20CropW.png)
 
 ## Crop
-After down scale to 512 pixel width or height. Upload to [BIRME](https://www.birme.net/?target_width=512&target_height=512) and crop to your subject, if unrelated character in crop area, remove it!
+After down scale to 512 pixel width or height. Upload to [BIRME](https://www.birme.net/?target_width=512&target_height=512) and crop to your subject.
 
 ### NOTE
 BIRME downscale using **Nearest Neighbor Algorithm** will cause your picture no longer anti-aliased, always downscale with XnConvert!: 
@@ -129,7 +129,7 @@ Now, manually identify your waifu via **Edit Caption of Selected Image**, if wai
 After you done, click **Save all changes** Each picture will have text file along side:<br>
 ![FileExplorer](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dataset%20gotou%20hitori.png)
 
-# Training
+# Training (UNET)
 Once you satisfy with your tag, can begin training of your favorite waifu!
 
 ## Create Model
@@ -146,9 +146,9 @@ Once you satisfy with your tag, can begin training of your favorite waifu!
 2. Save Preview(s) Frequency (Epochs): `0`
 
 #### Batching
-1. Batch Size: `2`
-2. Gradient Accumulation Steps: `2`<br>
 *If you have more VRAM >10GB, increase both value can speed up your training!*
+1. Batch Size: `2`
+2. Gradient Accumulation Steps: `2`
 
 #### Learning Rate
 Leave it default

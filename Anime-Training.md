@@ -117,14 +117,25 @@ Other character too visible in the crop area, avoid at all cost unless you hardw
 ![visible eye](https://github.com/Anime4000/anime4000.github.io/raw/master/images/BIRME_NO1.png) ![another char in frame](https://github.com/Anime4000/anime4000.github.io/raw/master/images/BIRME_NO2.png)
 
 # Tagging
-This very important step, you need describe each picture what is that, manual tagging is preferred, you can use automatic Deep Danbooru or Waifu Tagger, however automatic tagging can lead to false positive
+This very important step, you need describe each picture what is that, manual tagging is preferred, you can use automatic DeepDanbooru or Waifu Tagger, however automatic tagging can lead to false positive
 
-Also keep tag short as possible.
-
-Incremental tag method will be use.
+⚠ Also keep tag short as possible.<br>
+⚠ Incremental tag method will be use.<br>
+⚠ Use [Danbooru Tag](https://danbooru.donmai.us/tags) preferred.
 
 ## Naming
 To systematically organize subject names for training files, it's important to arrange them in a consistent manner, such as starting with the **family name first.** This will make it easier for the Stable Diffusion algorithm to search for specific tokens inside UNET neural networks, and also ensure that the subjects are properly identified.
+
+## Tag Syntax
+Arrange your tag accordingly, where most important (character name) at first tag followed by clothing, expression...
+
+### Example
+| Character Name    | Clothing                   | Face Expression | Action        | Direction             | Camera          |
+|-------------------|----------------------------|-----------------|---------------|-----------------------|-----------------|
+| `gotou hitori`    | `pink jacket`              | `frown`         | `standing`    | `facing away`         | `from above`    |
+| `kita ikuyo`      | `blue dress`               | `smile`         | `walking`     | `facing to the side ` | `from below`    |
+| `shiina mahiru`   | `school uniform, blazer`   | `blush`         | `lying`       | `facing viewer`       | `from behind`   |
+| `kubo nagisa`     | `school uniform, cardigan` | `blush, smile`  | `sitting`     | `looking at viewer `  | `facing viewer` |
 
 ## Identify Your Waifu
 Look around, find what is most common dress that your waifu is wearing and use it as **default**

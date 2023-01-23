@@ -126,6 +126,12 @@ This very important step, you need describe each picture what is that, manual ta
 ## Naming
 To systematically organize subject names for training files, it's important to arrange them in a consistent manner, such as starting with the **family name first.** This will make it easier for the Stable Diffusion algorithm to search for specific tokens inside UNET neural networks, and also ensure that the subjects are properly identified.
 
+## Identify Your Waifu
+Look around, find what is most common dress that your waifu is wearing and use it as **default**
+
+## Example
+![tag](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth_tag.png)
+
 ## Tag Syntax
 Arrange your tag accordingly, where most important (character name) at first tag followed by clothing, expression...
 
@@ -136,13 +142,6 @@ Arrange your tag accordingly, where most important (character name) at first tag
 | <sup>`kita ikuyo`</sup>      | <sup>`blue dress`</sup>               | <sup>`smile`</sup>         | <sup>`walking`</sup>     | <sup>`facing to the side`</sup>  | <sup>`from below`</sup>    |
 | <sup>`shiina mahiru`</sup>   | <sup>`school uniform, blazer`</sup>   | <sup>`blush`</sup>         | <sup>`lying`</sup>       | <sup>`facing viewer`</sup>       | <sup>`from behind`</sup>   |
 | <sup>`kubo nagisa`</sup>     | <sup>`school uniform, cardigan`</sup> | <sup>`blush, smile`</sup>  | <sup>`sitting`</sup>     | <sup>`looking at viewer <sup>`  | <sup>`facing viewer`</sup> |
-
-
-## Identify Your Waifu
-Look around, find what is most common dress that your waifu is wearing and use it as **default**
-
-## Example
-![tag](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth_tag.png)
 
 ### Face Expression
 This optional, if you want keep dataset face expression, append the tag:<br>

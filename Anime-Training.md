@@ -1,6 +1,30 @@
 # Preamble
 In this wiki, show basic steps how to train your own anime `waifu`,
 
+## Table of Content
+1. [Prerequisite](Anime-Training#prerequisite)
+   * [Software](Anime-Training#software)
+   * [Hardware](Anime-Training#hardware)
+   * [Linux 10GB VRAM Limitation](Anime-Training#limitation)
+2. [Dataset](Anime-Training#dataset)
+   * [Source Image](Anime-Training#source-image)
+     * [Good](Anime-Training#good-source)
+     * [Bad](Anime-Training#bad-source)
+   * [Preprocess](Anime-Training#preprocess)
+     * [Upscale](Anime-Training#upscale)
+     * [Downscale](Anime-Training#downscale)
+   * [Crop](Anime-Training#crop)
+     * [Good](nime-Training#good-cropping)
+     * [Acceptable](Anime-Training#acceptable)
+     * [Bad](Anime-Training#no)
+3. [Tagging](Anime-Training#tagging)
+   * [Example](Anime-Training#example)
+   * [Dataset Tag Editor](Anime-Training#dataset-tag-editor)
+4. [Training](Anime-Training#training-unet)
+   * [Create Model](Anime-Training#create-model)
+   * [Settings](Anime-Training#settings)
+   * [Concepts](Anime-Training#concepts)
+
 # Prerequisite
 ## Software
 1. Windows 10/11

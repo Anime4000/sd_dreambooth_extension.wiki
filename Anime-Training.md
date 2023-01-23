@@ -75,8 +75,10 @@ Check every picture manually make sure picture fall into **Good Source** categor
 If your source from a screenshot, or low resolution JPEG, you need upscale it first to reduce compression artifacts, using build-in upscaler at **Extra** tab inside Stable Diffusion WebUI, and choose **R-ESRGAN 4x+ Anime6B** at `2.5`<br>
 ![SDWebUI_ExtraTab.PNG](https://github.com/Anime4000/anime4000.github.io/raw/master/images/SDWebUI_ExtraTab.PNG)
 
+⚠ Using `4` times upscale can lead to thick art line, downscale will be issue!
+
 ## Downscale
-Upscaled picture must be download scale!
+⚠ All picture must be download scale!
 1. Hide bad upscale
 2. Reduce art line thickness
 3. Eliminate compression artifact
@@ -99,7 +101,7 @@ Use [XnConvert](https://www.xnview.com/en/xnconvert/#downloads) to properly down
 After down scale to 512 pixel width or height. Upload to [BIRME](https://www.birme.net/?target_width=512&target_height=512) and crop to your subject.
 
 ### NOTE
-BIRME downscale using **Nearest Neighbor Algorithm** will cause your picture no longer anti-aliased, always downscale with XnConvert!: 
+BIRME downscale using **Nearest Neighbor Algorithm** will cause your picture no longer anti-aliased,<br>always downscale with XnConvert: 
 ![XnConvert vs BRIME](https://github.com/Anime4000/anime4000.github.io/raw/master/images/XnConvertVsBRIME.png)
 
 ### Good Cropping

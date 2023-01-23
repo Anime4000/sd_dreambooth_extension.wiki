@@ -141,7 +141,7 @@ Arrange your tag accordingly, where most important (character name) at first tag
 | <sup>`gotou hitori`</sup>    | <sup>`pink jacket`</sup>              | <sup>`frown`</sup>         | <sup>`standing`</sup>    | <sup>`facing away`</sup>         | <sup>`from above`</sup>    |
 | <sup>`kita ikuyo`</sup>      | <sup>`blue dress`</sup>               | <sup>`smile`</sup>         | <sup>`walking`</sup>     | <sup>`facing to the side`</sup>  | <sup>`from below`</sup>    |
 | <sup>`shiina mahiru`</sup>   | <sup>`school uniform, blazer`</sup>   | <sup>`blush`</sup>         | <sup>`lying`</sup>       | <sup>`facing viewer`</sup>       | <sup>`from behind`</sup>   |
-| <sup>`kubo nagisa`</sup>     | <sup>`school uniform, cardigan`</sup> | <sup>`blush, smile`</sup>  | <sup>`sitting`</sup>     | <sup>`looking at viewer <sup>`  | <sup>`facing viewer`</sup> |
+| <sup>`kubo nagisa`</sup>     | <sup>`school uniform, cardigan`</sup> | <sup>`blush, smile`</sup>  | <sup>`sitting`</sup>     | <sup>`looking at viewer`</sup>  | <sup>`facing viewer`</sup> |
 
 ### Face Expression
 This optional, if you want keep dataset face expression, append the tag:<br>

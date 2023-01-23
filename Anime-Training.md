@@ -196,6 +196,8 @@ This optional
 
 You can do this `standing, facing away, looking at viewer` to make anime character body away while head look at you
 
+More tag can be found at [Danbooru](https://danbooru.donmai.us/tags)
+
 ## Dataset Tag Editor
 Use Dataset Tag Editor to speed up tagging process, first step to add character name `gotou hitori`<br>
 ![DSTE](https://github.com/Anime4000/anime4000.github.io/raw/master/images/DatasetTagEditor1.png)
@@ -221,7 +223,7 @@ Once you satisfy with your tag, can begin training of your favorite waifu!
 ![DB Create Model](https://github.com/Anime4000/anime4000.github.io/raw/master/images/DB_CreateModel.PNG)
 
 1. Set a **Name**
-2. Choose *Source Checkpoint* (example: `Anything-V3.0-pruned.ckpt`)
+2. Choose *Source Checkpoint* (eg: `Anything-V3.0-pruned-fp32.ckpt`)
 3. Optional: ☑ `Extract EMA Weights` <sup>some ckpt has contain EMA and non-EMA</sup>
 4. Click **Create Model**
 

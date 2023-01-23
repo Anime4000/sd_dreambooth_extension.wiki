@@ -9,6 +9,7 @@ In this wiki, show basic steps how to train your own anime `waifu` or `harem`,
 2. [Dataset](Anime-Training#dataset)
    * [Source Image](Anime-Training#source-image)
      * [Good](Anime-Training#good-source)
+     * [Acceptable](Anime-Training#acceptable)
      * [Bad](Anime-Training#bad-source)
    * [Preprocess](Anime-Training#preprocess)
      * [Upscale](Anime-Training#upscale)
@@ -58,13 +59,17 @@ Similar to [ELI5 Training](ELI5-Training#1-create-a-dataset) with different twea
 * **Uncomplicated** <sup>Avoid rare expression, wearing a mask, glitched, blurry, ...</sup>
 * **Less Close-up** <sup>Too many close-up will make txt2img more close-up, losing it's diversity</sup>
 
+### Acceptable
+* **Text** <sup>text on t-shirt, dialog. Try minimise/less of this</sup>
+* **Low Light** <sup>avoid low light (dungeon, underworld)</sup>
+* **Too Bright** <sup>avoid bright scene (lens flare, god rays over character face)</sup>
+
 ### Bad Source
 * **Wrong Aspect Ratio** <sup>Your waifu getting squeezed*
-* **Low Light/Too Bright** <sup>It's advisable to avoid low light (dungeon, underworld) or bright (lens flare, god rays over character face)</sup>
 * **Indistinguishable** <sup>Repeated frame, same background, same angle</sup>
 * **Multiple Character** <sup>Other dude getting close to your waifu that can't be crop away</sup>
 * **Background Waifu** <sup>Your waifu is not main focus and blurred, behind another</sup>
-* **Text** <sup>Having text inside, subtitle, dialog. Try minimise/less of this</sup>
+* **Subtitle**
 
 Think of Dreambooth as an employee that is learning from your dataset. Don't give it too complex of tasks or it can result in incomplete training (under-trained), errors and glitches in the training (over-trained), or the model becoming too specific to your dataset and not generalizing well to new data (over-fitting).
 

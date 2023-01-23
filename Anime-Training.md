@@ -262,6 +262,7 @@ Once training is complete, it will produce a report and sanity check, can start 
 If you plan to train your model in stages, it's best to start with the smaller parts of the body such as legs, fingers, and thighs. Training on these smaller parts first will significantly improve the overall performance of your model without destroying your `waifu`.
 
 ## Multi-Stages
+### ⚠ This part is Work In Progress ⚠
 Training in stages can make the image generation process (txt2img) better by using a more advanced set of rules (higher CFG). A technique called LoRA Text Encoder is a good option to use instead of UNET Text Encoder because it can prevent errors and overfitting.
 
 ![LoRA UNET interleaved](https://github.com/Anime4000/anime4000.github.io/raw/master/images/LoRA_UNET_interleaved.png)

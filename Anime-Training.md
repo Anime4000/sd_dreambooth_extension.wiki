@@ -29,7 +29,7 @@ In this wiki, show basic steps how to train your own anime `waifu` or `harem`,
    * [TEnc + UNET](Anime-Training#TEnc--unet)
    * [LoRA + UNET](Anime-Training#lora--unet)
 6. [Generate CKPT](Anime-Training#generate-ckpt)
-7. [Multi Concepts](Anime-Training#multi-concepts)
+7. [Multi Concepts](Anime-Training#multi-concepts) <sup>create your own harem world</sup>
 
 # Prerequisite
 ## Software

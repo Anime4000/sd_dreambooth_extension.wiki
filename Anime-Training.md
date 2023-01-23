@@ -24,6 +24,9 @@ In this wiki, show basic steps how to train your own anime `waifu` or `harem`,
    * [Create Model](Anime-Training#create-model)
    * [Settings](Anime-Training#settings)
    * [Concepts](Anime-Training#concepts)
+5. [Training in Stages](Anime-Training#training-in-stages)
+6. [Generate CKPT](Anime-Training#generate-ckpt)
+7. [Multi Concepts](Anime-Training#multi-concepts)
 
 # Prerequisite
 ## Software
@@ -233,7 +236,7 @@ Click **Save Settings** button first!, then click **Train**
 Once training is complete, it will produce a report and sanity check, can start trying.
 ![DB Train Done](https://github.com/Anime4000/anime4000.github.io/raw/master/images/DB_TrainComp.PNG)
 
-# Training On Top
+# Training in Stages
 ## Body Parts
 If you plan to train your model in stages, it's best to start with the smaller parts of the body such as legs, fingers, and thighs. Training on these smaller parts first will significantly improve the overall performance of your model without destroying your `waifu`.
 

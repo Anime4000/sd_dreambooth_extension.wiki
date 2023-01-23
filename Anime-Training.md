@@ -1,5 +1,5 @@
 # Preamble
-In this wiki, show basic steps how to train your own anime `waifu`,
+In this wiki, show basic steps how to train your own anime `waifu` or `harem`,
 
 ## Table of Content
 1. [Prerequisite](Anime-Training#prerequisite)
@@ -20,7 +20,7 @@ In this wiki, show basic steps how to train your own anime `waifu`,
 3. [Tagging](Anime-Training#tagging)
    * [Example](Anime-Training#example)
    * [Dataset Tag Editor](Anime-Training#dataset-tag-editor)
-4. [Training](Anime-Training#training-unet)
+4. [Training](Anime-Training#training)
    * [Create Model](Anime-Training#create-model)
    * [Settings](Anime-Training#settings)
    * [Concepts](Anime-Training#concepts)
@@ -153,7 +153,7 @@ Now, manually identify your waifu via **Edit Caption of Selected Image**, if wai
 After you done, click **Save all changes** Each picture will have text file along side:<br>
 ![FileExplorer](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dataset%20gotou%20hitori.png)
 
-# Training (UNET)
+# Training
 Once you satisfy with your tag, can begin training of your favorite waifu!
 
 ## Create Model
@@ -165,6 +165,9 @@ Once you satisfy with your tag, can begin training of your favorite waifu!
 
 ## Settings
 ### Basic
+#### General
+If you have 8GB of VRAM: ☑ Use LORA
+
 #### Intervals
 1. Save Model Frequency (Epochs): `0`
 2. Save Preview(s) Frequency (Epochs): `0`
@@ -174,8 +177,19 @@ Once you satisfy with your tag, can begin training of your favorite waifu!
 1. Batch Size: `2`
 2. Gradient Accumulation Steps: `2`
 
+### Learning Rate
 #### Learning Rate
-Leave it default
+* Character: `0.000002`
+* Body Parts: `0.000002` - `0.000005` <sup>Depend complexity of your training</sup>
+
+#### LoRA UNET
+* `0.0002`
+
+#### LoRA Text Encoder
+* `0.0001`
+
+> LoRA is new training engine and replace UNET, more testing against anime is needed
+
 
 #### Image Processing
 1. Sanity Sample Prompt: `masterpiece, best quality, 1girl`
@@ -207,7 +221,7 @@ Leave it default
 Add more concepts with same value.
 
 ## Savings (optional)
-* ☑ Save in .safetensors format <sup>if you plan to share with internet</sup>
+* ☑ Save in `.safetensors` format <sup>if you plan to share with internet</sup>
 * ☑ Half Model <sup>Model in 2GB size, this might help to reduce your SSD write life-time</sup>
 
 # Start Training!
@@ -216,3 +230,34 @@ Click **Save Settings** button first!, then click **Train**
 Once training is complete, it will produce a report and sanity check, can start trying.
 ![DB Train Done](https://github.com/Anime4000/anime4000.github.io/raw/master/images/DB_TrainComp.PNG)
 
+# Training On Top
+## Body Parts
+If you plan to train your model in stages, it's best to start with the smaller parts of the body such as legs, fingers, and thighs. Training on these smaller parts first will significantly improve the overall performance of your model without destroying your `waifu`.
+
+## Multi-Stages
+Training in stages can make the image generation process (txt2img) better by using a more advanced set of rules (higher CFG). A technique called LoRA Text Encoder is a good option to use instead of UNET Text Encoder because it can prevent errors and overfitting.
+
+![LoRA UNET interleaved](https://github.com/Anime4000/anime4000.github.io/raw/master/images/LoRA_UNET_interleaved.png)
+
+Since there is a limit on the amount of memory available (10GB VRAM), using LoRA Text Encoder first can help identify specific phrases and language patterns, and then using UNET in the second stage to apply these patterns to the desired subject.
+
+1. LoRA
+   * ☑ Use LoRA
+   * LoRA UNET Learning Rate: `0.0002` - `0.0005`
+   * LoRA Text Encoder Learning Rate: `0.0001`
+   * Step Ratio of Text Encoder Training: `0`
+   * Lora Weight: `0` - `0.5` (Saving > LoRA)
+
+2. Stage 2: UNET
+   * ❌ Use LoRA
+
+# Generate Ckpt
+To compile UNET and LoRA, do this step
+
+1. Choose Model
+2. Click Load Settings
+3. Choose LoRA Model <sup>optional</sup>
+4. Click Save Settings
+5. Click Generate Ckpt
+
+Before clicking **Save Settings**, adjust your desire **Lora Weight**

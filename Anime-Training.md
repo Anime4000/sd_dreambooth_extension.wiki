@@ -150,16 +150,47 @@ Arrange your tag accordingly, where most important (character name) at first tag
 | <sup>`kubo nagisa`</sup>     | <sup>`school uniform, cardigan`</sup> | <sup>`blush, smile`</sup>  | <sup>`sitting`</sup>     | <sup>`looking at viewer`</sup>  | <sup>`facing viewer`</sup> |
 
 ### Face Expression
-This optional, if you want keep dataset face expression, append the tag:<br>
-`gotou hitori, school uniform, frown`
+List common tag that widely use
+* `smile`
+* `open mouth`
+* `naughty face`
+* `frown`
+* `happy`
 
 ### Camera Angle
-This optional, but can help A.I. understand the angle of the dataset, append the tag:<br>
-`gotou hitori, school uniform, smile, from side`
+List known camera angle, however, direction like Left and Right are not to known
+* `from above`
+* `from below`
+* `from behind`
+* `from side`
 
 ### Activity
-This optional, if your base model is having bad `finger`, describe it and append the tag:<br>
-`gotou hitori, school uniform, sad, facing viewer, holding phone`
+This optional
+* `holding phone`
+* `holding food`
+* `walking`
+* `standing`, `lying`
+* `waving`
+
+### Body Direction
+* `facing viewer`
+* `facing away`
+* `facing another`
+* `facing to the side`
+* `facing up`
+* `facing down`
+* `facing back`
+
+### Looking at
+* `looking at viewer`
+* `looking back`
+* `looking at another`
+* `looking to the side`
+* `looking away`
+* `looking up`
+* `looking down`
+
+You can do this `standing, facing away, looking at viewer` to make anime character body away while head look at you
 
 ## Dataset Tag Editor
 Use Dataset Tag Editor to speed up tagging process, first step to add character name `gotou hitori`<br>
@@ -273,10 +304,13 @@ For 10GB VRAM user (RTX 3080), You can train Text Encoder first, then resume tra
 * Clip Skip: `2`
 
 ### Stage 2: UNET
-* Training Steps Per Image (Epochs): `100`
+* Training Steps Per Image (Epochs): `75` - `100`
 * ❌ Use EMA
 * ☑ Train UNET
 * Step Ratio of Text Encoder Training: `0`
+
+You can do balanced Text Encoder and UNET Epochs (25 + 70), also can do over a little 125% (25 + 100).<br>
+All of this you need to find good balance of your subject!
 
 ## LoRA + UNET
 ### ⚠ This Part is Work In Progress ⚠

@@ -309,7 +309,7 @@ For 10GB VRAM user (RTX 3080), You can train Text Encoder first, then resume tra
 * ☑ Train UNET
 * Step Ratio of Text Encoder Training: `0`
 
-You can do balanced Text Encoder and UNET Epochs (25 + 70), also can do over a little 125% (25 + 100).<br>
+You can do balanced Text Encoder and UNET Epochs (25 + 70), also can do over a little >100 (25 + 100) or (35 + 100)<br>
 All of this you need to find good balance of your subject!
 
 ## LoRA + UNET

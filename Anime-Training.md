@@ -275,8 +275,6 @@ Before clicking **Save Settings**, adjust your desire **Lora Weight**
 As 2023/01 update, 4 concepts is supported, if you want to train own anime harem, there are way to do that...
 
 ## Interleaving Dataset
-Combine all your waifu into single folder along side `.txt` file, arrange and rename like picture example above
-
 ### Arrange Dataset
 You can rename this easily by using [Advanced Renamer](https://www.advancedrenamer.com/).
 
@@ -309,5 +307,6 @@ Once you have setup proper rename rules, add dataset along side `.txt` file into
 Proceed next waifu, New Number `2`, `3`, ...
 
 ### Example Good Interleaved
+Combine all your waifu into single folder along side `.txt` file, arrange and rename like picture example below
 ![DataSetInterleaving](https://github.com/Anime4000/anime4000.github.io/raw/master/images/DataSetInterleaving.png)
 

@@ -312,6 +312,25 @@ For 10GB VRAM user (RTX 3080), You can train Text Encoder first, then resume tra
 You can do balanced Text Encoder and UNET Epochs (25 + 70), also can do over a little >100 (25 + 100) or (35 + 100)<br>
 All of this you need to find good balance of your subject!
 
+### Training Results
+![TEnc + EMA 25 Epochs, UNET 75 Epochs](https://github.com/Anime4000/anime4000.github.io/raw/master/images/TEncEMA25_UNET75.png)<br>
+With proper Text Encoder training, your **dataset** will be added into UNET rather-then replacing generic tag (eg: `1girl`)
+
+#### Settings Used
+* 10 dataset
+   * Instance Prompt: `1girl, [filewords]` <sup>you can omit `1girl` if generic style get replaced</sup>
+* Stage 1
+   * `25` Epochs
+   * ☑ Use EMA
+   * ❌ Train UNET
+   * Step Ratio of Text Encoder Training: `1`
+   * Clip Skip: `2`
+* Stage 2
+   * `75` Epochs
+   * ❌ Use EMA
+   * ☑ Train UNET
+   * Step Ratio of Text Encoder Training: `0`
+
 ## LoRA + UNET
 ### ⚠ This Part is Work In Progress ⚠
 Training in stages can make the image generation process (txt2img) better by using a more advanced set of rules (higher CFG). A technique called LoRA Text Encoder is a good option to use instead of UNET Text Encoder because it can prevent errors and overfitting.

@@ -215,10 +215,18 @@ Once you satisfy with your tag, can begin training of your favorite waifu!
 
 ## Create Model
 ![DB Create Model](https://github.com/Anime4000/anime4000.github.io/raw/master/images/DB_CreateModel.PNG)
+
 1. Set a **Name**
 2. Choose *Source Checkpoint* (example: `Anything-V3.0-pruned.ckpt`)
 3. Optional: ☑ `Extract EMA Weights` <sup>some ckpt has contain EMA and non-EMA</sup>
 4. Click **Create Model**
+
+### ⚠ Checkpoint Merger Model
+Avoid using model that has been "Checkpoint Merger" or "Merge Frankenstein", please use original model for better training results.
+
+List known model for anime
+1. WaifuDiffusion
+2. AnythingV3
 
 ## Settings
 ### Basic

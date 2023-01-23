@@ -220,7 +220,9 @@ If you have 8GB of VRAM: ☑ Use LORA
 2. Mixed Precision: `fp16`
 3. Memory Attention: `xformers`
 4. Step Ratio of Text Encoder Training: `0`
-5. Optional: AdamW Weight Decay: `0.009` - `0.005` <sup>depending how complex is your waifu, set to zero will make A.I. learn closely but bad job at re-drawing (over-fitting)</sup>
+5. Optional: AdamW Weight Decay: `0.01` - `0.005`
+   * Body Part: `0.008` - `0.005`
+   * Character: `0.01`
 
 ## Concepts
 ### Directories

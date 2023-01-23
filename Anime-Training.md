@@ -25,6 +25,7 @@ In this wiki, show basic steps how to train your own anime `waifu` or `harem`,
    * [Settings](Anime-Training#settings)
    * [Concepts](Anime-Training#concepts)
 5. [Training in Stages](Anime-Training#training-in-stages)
+   * [LoRA + UNET](Anime-Training#multi-stages)
 6. [Generate CKPT](Anime-Training#generate-ckpt)
 7. [Multi Concepts](Anime-Training#multi-concepts)
 

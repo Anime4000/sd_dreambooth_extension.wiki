@@ -78,7 +78,7 @@ If your source from a screenshot, or low resolution JPEG, you need upscale it fi
 ⚠ Using `4` times upscale can lead to thick art line, downscale will be issue!
 
 ## Downscale
-⚠ All picture must be download scale!
+⚠ All picture must be downscale!
 1. Hide bad upscale
 2. Reduce art line thickness
 3. Eliminate compression artifact

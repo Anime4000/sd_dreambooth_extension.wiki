@@ -14,7 +14,7 @@ In this wiki, show basic steps how to train your own anime `waifu` or `harem`,
      * [Upscale](Anime-Training#upscale)
      * [Downscale](Anime-Training#downscale)
    * [Crop](Anime-Training#crop)
-     * [Good](nime-Training#good-cropping)
+     * [Good](Anime-Training#good-cropping)
      * [Acceptable](Anime-Training#acceptable)
      * [Bad](Anime-Training#no)
 3. [Tagging](Anime-Training#tagging)

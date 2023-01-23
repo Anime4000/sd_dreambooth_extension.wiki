@@ -26,7 +26,8 @@ In this wiki, show basic steps how to train your own anime `waifu` or `harem`,
    * [Settings](Anime-Training#settings)
    * [Concepts](Anime-Training#concepts)
 5. [Training in Stages](Anime-Training#training-in-stages)
-   * [LoRA + UNET](Anime-Training#multi-stages)
+   * [TEnc + UNET](Anime-Training#TEnc--unet)
+   * [LoRA + UNET](Anime-Training#lora--unet)
 6. [Generate CKPT](Anime-Training#generate-ckpt)
 7. [Multi Concepts](Anime-Training#multi-concepts)
 
@@ -261,8 +262,24 @@ Once training is complete, it will produce a report and sanity check, can start 
 ## Body Parts
 If you plan to train your model in stages, it's best to start with the smaller parts of the body such as legs, fingers, and thighs. Training on these smaller parts first will significantly improve the overall performance of your model without destroying your `waifu`.
 
-## Multi-Stages
-### ⚠ This part is Work In Progress ⚠
+## TEnc + UNET
+For 10GB VRAM user (RTX 3080), You can train Text Encoder first, then resume training without Text Encoder
+
+### Stage 1: Text Encoder
+* Training Steps Per Image (Epochs): `25`
+* ☑ Use EMA <sup>optional</sup>
+* ❌ Train UNET
+* Step Ratio of Text Encoder Training: `1`
+* Clip Skip: `2`
+
+### Stage 2: UNET
+* Training Steps Per Image (Epochs): `100`
+* ❌ Use EMA
+* ☑ Train UNET
+* Step Ratio of Text Encoder Training: `0`
+
+## LoRA + UNET
+### ⚠ This Part is Work In Progress ⚠
 Training in stages can make the image generation process (txt2img) better by using a more advanced set of rules (higher CFG). A technique called LoRA Text Encoder is a good option to use instead of UNET Text Encoder because it can prevent errors and overfitting.
 
 ![LoRA UNET interleaved](https://github.com/Anime4000/anime4000.github.io/raw/master/images/LoRA_UNET_interleaved.png)

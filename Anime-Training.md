@@ -288,7 +288,7 @@ lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer
 ```
 
 ## Image Generation
-1. Class Images Per Instance Image: `0`<br><sup>Value `10` is good balance to counter over-training and over-fitting</sup>
+1. Class Images Per Instance Image: `0`<br><sup>Value `2` - `10` is good balance to counter over-training and over-fitting</sup>
 2. Classification CFG Scale: `12`<br><sup>Most anime model using CFG 12, why not.</sup>
 3. Sample Seed: `420420`<br><sup>Can be any number, useful to track sample results</sup>
 4. Sample CFG Scale: `12`<br><sup>Same reasons</sup>

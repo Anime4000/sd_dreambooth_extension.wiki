@@ -2,38 +2,39 @@
 In this wiki, show basic steps how to train your own anime `waifu` or `harem`,
 
 ## Table of Content
-1. [Prerequisite](Anime-Training#prerequisite)
-   * [Software](Anime-Training#software)
-   * [Hardware](Anime-Training#hardware)
-   * [Linux 10GB VRAM Limitation](Anime-Training#limitation)
-2. [Dataset](Anime-Training#dataset)
-   * [Source Image](Anime-Training#source-image)
-     * [Good](Anime-Training#good-source)
-     * [Acceptable](Anime-Training#acceptable)
-     * [Bad](Anime-Training#bad-source)
-   * [Preprocess](Anime-Training#preprocess)
-     * [Upscale](Anime-Training#upscale)
-     * [Downscale](Anime-Training#downscale)
-   * [Crop](Anime-Training#crop)
-     * [Good](Anime-Training#good-cropping)
-     * [Acceptable](Anime-Training#acceptable-1)
-     * [Bad](Anime-Training#no)
-3. [Tagging](Anime-Training#tagging)
-   * [Example](Anime-Training#example)
-   * [Dataset Tag Editor](Anime-Training#dataset-tag-editor)
-4. [Training](Anime-Training#training)
-   * [Create Model](Anime-Training#create-model)
-   * [Settings](Anime-Training#settings)
-   * [Concepts](Anime-Training#concepts)
-5. [Training in Stages](Anime-Training#training-in-stages)
-   * [TEnc + UNET](Anime-Training#TEnc--unet)
-   * [LoRA + UNET](Anime-Training#lora--unet)
-6. [Generate CKPT](Anime-Training#generate-ckpt)
-7. [Multi Concepts](Anime-Training#multi-concepts) <sup>create your own harem world</sup>
-8. [Troubleshoot](Anime-Training#troubleshoot)
-   * [Over Fitting](Anime-Training#over-fitting)
-   * [Over Training](Anime-Training#over-training)
-   * [Under Training](Anime-Training#under-training)
+1. [[Prerequisite|Anime-Training#prerequisite]]
+   * [[Software|Anime-Training#software]]
+   * [[Hardware|Anime-Training#hardware]]
+   * [[Linux 10GB VRAM Limitation|Anime-Training#limitation]]
+2. [[Dataset|Anime-Training#dataset]]
+   * [[Source Image|Anime-Training#source-image]]
+     * [[Good|Anime-Training#good-source]]
+     * [[Acceptable|Anime-Training#acceptable]]
+     * [[Bad|Anime-Training#bad-source]]
+   * [[Preprocess|Anime-Training#preprocess]]
+     * [[Upscale|Anime-Training#upscale]]
+     * [[Downscale|Anime-Training#downscale]]
+   * [[Crop|Anime-Training#crop]]
+     * [[Good|Anime-Training#good-cropping]]
+     * [[Acceptable|Anime-Training#acceptable-1]]
+     * [[Bad|Anime-Training#no]]
+3. [[Tagging|Anime-Training#tagging]]
+   * [[Example|Anime-Training#example]]
+   * [[Dataset Tag Editor|Anime-Training#dataset-tag-editor]]
+4. [[Training|Anime-Training#training]]
+   * [[Create Model|Anime-Training#create-model]]
+   * [[Settings|Anime-Training#settings]]
+   * [[Concepts|Anime-Training#concepts]]
+5. [[Training in Stages|Anime-Training#training-in-stages]]
+   * [[TEnc + UNET|Anime-Training#TEnc--unet]]
+   * [[LoRA + UNET|Anime-Training#lora--unet]]
+6. [[Generate CKPT|Anime-Training#generate-ckpt]]
+7. [[Multi Concepts|Anime-Training#multi-concepts]] <sup>create your own harem world</sup>
+8. [[Troubleshoot|Anime-Training#troubleshoot]]
+   * [[Over Fitting|Anime-Training#over-fitting]]
+   * [[Over Training|Anime-Training#over-training]]
+   * [[Under Training|Anime-Training#under-training]]
+   * [[VRAM OOM|Anime-Training#vram-oom]] <sup>tldr; buy good GPU at first place</sup>
 
 # Prerequisite
 ## Software
@@ -452,3 +453,8 @@ Another solution is to reduce the learning rate. The learning rate controls how 
 You also can increase the text encoder scale, because the text encoder is used to generate captions for the generated 3D models of people. If the text encoder is too simple, it may undertrain and produce nothing of your dataset or incomplete or wrong picture.
 
 In summary, Under-training happens when a model is not trained for long enough or with enough data, and it is not able to capture the patterns in the data. To troubleshoot under-training, you can resume training for the same number of epochs, reduce the learning rate, or increase the text encoder scale.
+
+## VRAM OOM
+When training deep learning models, it is important to have enough memory (VRAM) on your GPU. This is because the model needs to store all the weights and intermediate computations during the training process.
+
+Having a GPU with 12GB or more of VRAM, such as the RTX 3060 12GB, RTX 3080 12GB, RTX 4080 16GB, can help prevent issues such as out of memory (OOM) errors, under-training, over-training, and over-fitting.

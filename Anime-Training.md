@@ -81,7 +81,7 @@ Similar to [ELI5 Training](ELI5-Training#1-create-a-dataset) with different twea
 Think of Dreambooth as an employee that is learning from your dataset. Don't give it too complex of tasks or it can result in incomplete training (under-trained), errors and glitches in the training (over-trained), or the model becoming too specific to your dataset and not generalizing well to new data (over-fitting).
 
 # Preprocess
-Check every picture manually make sure picture fall into **Good Source** category.
+Check every picture manually make sure picture fall into **Good Source** category and few Acceptable!
 
 ## Upscale
 If your source from a screenshot, or low resolution JPEG, you need upscale it first to reduce compression artifacts, using build-in upscaler at **Extra** tab inside Stable Diffusion WebUI, and choose **R-ESRGAN 4x+ Anime6B** at `2.5`<br>

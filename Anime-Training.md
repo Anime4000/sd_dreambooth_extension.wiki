@@ -121,11 +121,16 @@ Waifu is focused and blur background<br>
 
 ### Acceptable
 Other character have < 5% in the crop area, try make this few in dataset<br>
-![OK MAYBE](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_OK2.png) ![50-50](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_OK3.png)
+![OK MAYBE](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_OK2.png)
+![50-50](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_OK3.png)
 
 ### NO!
-Other character too visible in the crop area, avoid at all cost unless you hardworking and remove it<br>
-![visible eye](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_NO1.png) ![another char in frame](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_NO2.png)
+Character holding an object covering the face<br>
+![visible eye](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_NO1.png)<br>
+Other character too visible in the crop area<br>
+![another char in frame](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_NO2.png)<br>
+Character too close will cause your model lose variation!
+![Close-up](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_NO3.png)
 
 # Tagging
 This very important step, you need describe each picture what is that, manual tagging is preferred, you can use automatic DeepDanbooru or Waifu Tagger, however automatic tagging can lead to false positive

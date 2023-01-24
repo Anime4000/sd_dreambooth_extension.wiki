@@ -224,8 +224,8 @@ Once you satisfy with your tag, can begin training of your favorite waifu!
 
 1. Set a **Name**<br><sup>your model/project name, example: `UltimateWaifuMk1` *Ultimate Waifu Mark 1*</sup>
 2. Choose *Source Checkpoint*<br><sup>Example: `Anything-V3.0-pruned-fp32.ckpt`</sup>
-    * - [x] Extract EMA Weights<sup>Optional<br>some ckpt has contain EMA and non-EMA</sup>
-    * - [x] Unfreeze Model<sup>Optional<br>help your training not get replaced with global tag (eg: `1girl`) and improve model training, reduce over-training at cost of some VRAM</sup>
+    * - [x] Extract EMA Weights <sup>Optional<br>some ckpt has contain EMA and non-EMA</sup>
+    * - [x] Unfreeze Model <sup>Optional<br>help your training not get replaced with global tag (eg: `1girl`) and improve model training, reduce over-training at cost of some VRAM</sup>
 3. Click ![](https://img.shields.io/badge/-Create%20Model-orange)
 
 ### ⚠ Checkpoint Merger Model

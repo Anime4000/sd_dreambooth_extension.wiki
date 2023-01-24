@@ -58,22 +58,22 @@ Similar to [ELI5 Training](ELI5-Training#1-create-a-dataset) with different twea
 
 ## Source Image
 ### Good Source
-* **Sharp and High Resolution** <sup>Picture will be down-scaled to 512x512 pixel</sup>
-* **Clear and Clean** <sup>Waifu must be alone without other character in the frame</sup>
-* **Diversity** <sup>All waifu activity, location, different background, face expression, `from` `above`, `below`, `side`, `behind` `...`</sup>
-* **Uncomplicated** <sup>Avoid rare expression, wearing a mask, glitched, blurry, ...</sup>
-* **Less Close-up** <sup>Too many close-up will make txt2img more close-up, losing it's diversity</sup>
+* **Sharp and High Resolution**<br><sup>Picture will be down-scaled to 512x512 pixel</sup>
+* **Clear and Clean**<br><sup>Waifu must be alone without other character in the frame</sup>
+* **Diversity**<br><sup>All waifu activity, location, different background, face expression, `from` `above`, `below`, `side`, `behind` `...`</sup>
+* **Uncomplicated**<br><sup>Avoid rare expression, wearing a mask, glitched, blurry, ...</sup>
+* **Less Close-up**<br><sup>Too many close-up will make txt2img more close-up, losing it's diversity</sup>
 
 ### Acceptable
-* **Text** <sup>text on t-shirt, dialog. Try minimise/less of this</sup>
-* **Low Light** <sup>avoid low light (dungeon, underworld)</sup>
-* **Too Bright** <sup>avoid bright scene (lens flare, god rays over character face)</sup>
+* **Text**<br><sup>text on t-shirt, dialog. Try minimise/less of this</sup>
+* **Low Light**<br><sup>avoid low light (dungeon, underworld)</sup>
+* **Too Bright**<br><sup>avoid bright scene (lens flare, god rays over character face)</sup>
 
 ### Bad Source
-* **Wrong Aspect Ratio** <sup>Your waifu getting squeezed*
-* **Indistinguishable** <sup>Repeated frame, same background, same angle</sup>
-* **Multiple Character** <sup>Other dude getting close to your waifu that can't be crop away</sup>
-* **Background Waifu** <sup>Your waifu is not main focus and blurred, behind another</sup>
+* **Wrong Aspect Ratio**<br><sup>Your waifu getting squeezed*
+* **Indistinguishable**<br><sup>Repeated frame, same background, same angle</sup>
+* **Multiple Character**<br><sup>Other dude getting close to your waifu that can't be crop away</sup>
+* **Background Waifu**<br><sup>Your waifu is not main focus and blurred, behind another</sup>
 * **Subtitle**
 
 Think of Dreambooth as an employee that is learning from your dataset. Don't give it too complex of tasks or it can result in incomplete training (under-trained), errors and glitches in the training (over-trained), or the model becoming too specific to your dataset and not generalizing well to new data (over-fitting).
@@ -168,14 +168,6 @@ List known camera angle, however, direction like Left and Right are not to known
 * `from behind`
 * `from side`
 
-### Activity
-This optional
-* `holding phone`
-* `holding food`
-* `walking`
-* `standing`, `lying`
-* `waving`
-
 ### Body Direction
 * `facing viewer`
 * `facing away`
@@ -193,6 +185,14 @@ This optional
 * `looking away`
 * `looking up`
 * `looking down`
+
+### Activity
+*<sup>This optional</sup>*
+* `holding phone`
+* `holding food`
+* `walking`
+* `standing`, `lying`
+* `waving`
 
 You can do this `standing, facing away, looking at viewer` to make anime character body away while head look at you
 
@@ -222,9 +222,9 @@ Once you satisfy with your tag, can begin training of your favorite waifu!
 ## Create Model
 ![DB Create Model](https://github.com/Anime4000/anime4000.github.io/raw/master/images/DB_CreateModel.PNG)
 
-1. Set a **Name**
-2. Choose *Source Checkpoint* (eg: `Anything-V3.0-pruned-fp32.ckpt`)
-3. Optional: ☑ `Extract EMA Weights` <sup>some ckpt has contain EMA and non-EMA</sup>
+1. Set a **Name**<br><sup>your model/project name, example: `UltimateWaifuMk1` *Ultimate Waifu Mark 1*</sup>
+2. Choose *Source Checkpoint*<br><sup>Example: `Anything-V3.0-pruned-fp32.ckpt`</sup>
+3. Optional: ☑ `Extract EMA Weights`<br><sup>some ckpt has contain EMA and non-EMA</sup>
 4. Click **Create Model**
 
 ### ⚠ Checkpoint Merger Model
@@ -237,7 +237,7 @@ List known model for anime
 ## Settings
 ### Basic
 #### General
-If you have 8GB of VRAM: ☑ Use LORA
+If you have 8GB of VRAM:<br>☑ Use LORA
 
 #### Intervals
 1. Save Model Frequency (Epochs): `0`
@@ -248,22 +248,19 @@ If you have 8GB of VRAM: ☑ Use LORA
 1. Batch Size: `2`
 2. Gradient Accumulation Steps: `2`
 
-### Learning Rate
 #### Learning Rate
-* Character: `0.000002`
-* Body Parts: `0.000002` - `0.000005` <sup>Depend complexity of your training</sup>
+* Learning Rate
+   * Character: `0.000002`
+   * Body Parts: `0.000002` - `0.000005`
+* LoRA (For 8GB GPU)
+   * LoRA UNET Learning Rate: `0.0001`
+   * LoRA ext Encoder Learning Rate: `0.00005`
 
-#### LoRA UNET
-* `0.0002`
-
-#### LoRA Text Encoder
-* `0.0001`
-
-> LoRA is new training engine and replace UNET, more testing against anime is needed
+> ⚠ LoRA is new training engine and replace UNET, more testing against anime is needed
 
 
 #### Image Processing
-1. Sanity Sample Prompt: `masterpiece, best quality, 1girl`
+* Sanity Sample Prompt: `masterpiece, best quality, 1girl`
 
 ### Advanced
 #### Tuning
@@ -278,24 +275,27 @@ If you have 8GB of VRAM: ☑ Use LORA
 ## Concepts
 ### Directories
 1. Dataset Directory: `X:\path\to\your\dataset`
+
 ### Prompts
 1. Instance Prompt: `[filewords]`
 2. Class Prompt: `[filewords]` <sup>Optional</sup>
 2. Sample Image Prompt: `masterpiece, best quality, 1girl, [filewords]`
-3. Classification Image Negative Prompt: `lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name`
-4. Sample Negative Prompt: `lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name`
+3. Sample & Classification Image Negative Prompt:<br>
+```
+lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name
+```
 
 ## Image Generation
-1. Class Images Per Instance Image: `0` <sup>Value `10` is good balance to counter over-training and over-fitting</sup>
-2. Classification CFG Scale: `12` <sup>Most anime model using CFG 12, why not.</sup>
-3. Sample Seed: `420420` <sup>Can be any number, useful to track sample results</sup>
-4. Sample CFG Scale: `12` <sup>Same reasons</sup>
+1. Class Images Per Instance Image: `0`<br><sup>Value `10` is good balance to counter over-training and over-fitting</sup>
+2. Classification CFG Scale: `12`<br><sup>Most anime model using CFG 12, why not.</sup>
+3. Sample Seed: `420420`<br><sup>Can be any number, useful to track sample results</sup>
+4. Sample CFG Scale: `12`<br><sup>Same reasons</sup>
 
 Add more concepts with same value.
 
 ## Savings (optional)
-* ☑ Save in `.safetensors` format <sup>if you plan to share with internet</sup>
-* ☑ Half Model <sup>Model in 2GB size, this might help to reduce your SSD write life-time</sup>
+* ☑ Save in `.safetensors` format<br><sup>if you plan to share with internet</sup>
+* ☑ Half Model<br><sup>Model in 2GB size, this might help to reduce your SSD write life-time</sup>
 
 # Start Training!
 Click **Save Settings** button first!, then click **Train**
@@ -332,7 +332,7 @@ With proper Text Encoder training, your **dataset** will be added into UNET rath
 
 #### Settings Used
 * 10 dataset
-   * Instance Prompt: `1girl, [filewords]` <sup>you can omit `1girl` if generic style get replaced</sup>
+   * Instance Prompt: `1girl, [filewords]`<br><sup>you can omit `1girl` if generic style get replaced</sup>
 * Stage 1
    * `25` Epochs
    * ☑ Use EMA
@@ -355,10 +355,9 @@ Since there is a limit on the amount of memory available (10GB VRAM), using LoRA
 
 ### Stage 1: LoRA
 * ☑ Use LoRA
-* LoRA UNET Learning Rate: `0.0002` - `0.0005`
-* LoRA Text Encoder Learning Rate: `0.0001`
-* Step Ratio of Text Encoder Training: `0`
-* Lora Weight: `0` - `0.5` (Saving > LoRA)
+* LoRA UNET Learning Rate: `0.0001` - `0.0005`
+* LoRA Text Encoder Learning Rate: `0.00005`
+* Step Ratio of Text Encoder Training: `1`
 
 ### Stage 2: UNET
 * ❌ Use LoRA
@@ -368,7 +367,7 @@ To compile UNET and LoRA, do this step
 
 1. Choose Model
 2. Click Load Settings
-3. Choose LoRA Model <sup>optional</sup>
+    * Choose LoRA Model <sup>optional</sup>
 4. Click Save Settings
 5. Click Generate Ckpt
 

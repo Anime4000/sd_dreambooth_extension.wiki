@@ -70,11 +70,11 @@ Similar to [ELI5 Training](ELI5-Training#1-create-a-dataset) with different twea
 * **Too Bright**<br><sup>avoid bright scene (lens flare, god rays over character face)</sup>
 
 ### Bad Source
-* **Wrong Aspect Ratio**<br><sup>Your waifu getting squeezed*
+* **Wrong Aspect Ratio**<br><sup>Your waifu getting squeezed</sup>
 * **Indistinguishable**<br><sup>Repeated frame, same background, same angle</sup>
 * **Multiple Character**<br><sup>Other dude getting close to your waifu that can't be crop away</sup>
 * **Background Waifu**<br><sup>Your waifu is not main focus and blurred, behind another</sup>
-* **Subtitle**
+* **Subtitle**<br><sup>Source from burned subtitle, bad screen shoot</sup>
 
 Think of Dreambooth as an employee that is learning from your dataset. Don't give it too complex of tasks or it can result in incomplete training (under-trained), errors and glitches in the training (over-trained), or the model becoming too specific to your dataset and not generalizing well to new data (over-fitting).
 

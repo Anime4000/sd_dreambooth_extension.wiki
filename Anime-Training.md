@@ -67,9 +67,9 @@ Similar to [ELI5 Training](ELI5-Training#1-create-a-dataset) with different twea
 * **Less Close-up**<br><sup>Too many close-up will make txt2img more close-up, losing it's diversity</sup>
 
 ### Acceptable
-* **Text**<br><sup>text on t-shirt, dialog. Try minimise/less of this</sup>
-* **Low Light**<br><sup>avoid low light (dungeon, underworld)</sup>
-* **Too Bright**<br><sup>avoid bright scene (lens flare, god rays over character face)</sup>
+* **Text**<br><sup>Text on t-shirt, dialog, signboard, try minimise/less of this</sup>
+* **Low Light**<br><sup>Avoid low light (dungeon, underworld)</sup>
+* **Too Bright**<br><sup>Avoid bright scene (lens flare, god rays over character face)</sup>
 
 ### Bad Source
 * **Wrong Aspect Ratio**<br><sup>Your waifu getting squeezed</sup>

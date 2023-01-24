@@ -16,6 +16,7 @@ It also adds several other features, including training multiple concepts simult
 * [[Basics|Basics]]
 * [[Installing the extension|Installation]]
 * [[ELI5 Training|ELI5-TRAINING]]
+* [[Anime Training|Anime-Training]]
 
 ## Advanced Stuffs
 

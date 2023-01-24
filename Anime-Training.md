@@ -129,7 +129,7 @@ Character holding an object covering the face<br>
 ![visible eye](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_NO1.png)<br>
 Other character too visible in the crop area<br>
 ![another char in frame](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_NO2.png)<br>
-Character too close will cause your model lose variation!
+Character too close will cause your model lose variation!<br>
 ![Close-up](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_NO3.png)
 
 # Tagging
@@ -158,6 +158,9 @@ Arrange your tag accordingly, where most important (character name) at first tag
 | <sup>`kita ikuyo`</sup>      | <sup>`blue dress`</sup>               | <sup>`smile`</sup>         | <sup>`walking`</sup>     | <sup>`facing to the side`</sup>  | <sup>`from below`</sup>    |
 | <sup>`shiina mahiru`</sup>   | <sup>`school uniform, blazer`</sup>   | <sup>`blush`</sup>         | <sup>`lying`</sup>       | <sup>`facing viewer`</sup>       | <sup>`from behind`</sup>   |
 | <sup>`kubo nagisa`</sup>     | <sup>`school uniform, cardigan`</sup> | <sup>`blush, smile`</sup>  | <sup>`sitting`</sup>     | <sup>`looking at viewer`</sup>  | <sup>`facing viewer`</sup> |
+
+### ⚠ Generic Tag 
+Avoid using generic tag (eg: `1girl`) for your waifu, it may lead to over-fitting cause other waifu become trained dataset
 
 ### Face Expression
 List common tag that widely use

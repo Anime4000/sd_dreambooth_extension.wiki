@@ -137,8 +137,10 @@ Character too close will cause your model lose variation!<br>
 This very important step, you need describe each picture what is that, manual tagging is preferred, you can use automatic DeepDanbooru or Waifu Tagger, however automatic tagging can lead to false positive
 
 ⚠ Also keep tag short as possible.<br>
+⚠ Avoid repeated tag: `skirt, pleated skirt` just `pleated skirt`<br>
 ⚠ Incremental tag method will be use.<br>
-⚠ Use [Danbooru Tag](https://danbooru.donmai.us/tags) preferred.
+⚠ Keep common tag to the left!<br>
+⚠ Use [Danbooru Tag](https://danbooru.donmai.us/tags) is preferred.
 
 ## Naming
 To systematically organize subject names for training files, it's important to arrange them in a consistent manner, such as starting with the **family name first.** This will make it easier for the Stable Diffusion algorithm to search for specific tokens inside UNET neural networks, and also ensure that the subjects are properly identified.

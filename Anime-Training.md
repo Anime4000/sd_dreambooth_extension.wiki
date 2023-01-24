@@ -48,6 +48,7 @@ In this wiki, show basic steps how to train your own anime `waifu` or `harem`,
 2. 16GB RAM
 3. Modern Nvidia GPU
 4. 10GB VRAM
+    * 8GB VRAM must use LoRA!
 
 # Limitation
 ![Nvidia TurboCache](https://upload.wikimedia.org/wikipedia/en/c/c6/Turbocache.jpg)

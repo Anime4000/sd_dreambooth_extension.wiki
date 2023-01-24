@@ -83,7 +83,7 @@ Check every picture manually make sure picture fall into **Good Source** categor
 
 ## Upscale
 If your source from a screenshot, or low resolution JPEG, you need upscale it first to reduce compression artifacts, using build-in upscaler at **Extra** tab inside Stable Diffusion WebUI, and choose **R-ESRGAN 4x+ Anime6B** at `2.5`<br>
-![SDWebUI_ExtraTab.PNG](https://github.com/Anime4000/anime4000.github.io/raw/master/images/SDWebUI_ExtraTab.PNG)
+![SDWebUI_ExtraTab.PNG](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/SDWebUI_ExtraTab.PNG)
 
 ⚠ Using `4` times upscale can lead to thick art line, downscale will be issue!
 
@@ -101,30 +101,30 @@ Use [XnConvert](https://www.xnview.com/en/xnconvert/#downloads) to properly down
 
 ### Wide Screen
 1. Mode: `Height`
-![Wide](https://github.com/Anime4000/anime4000.github.io/raw/master/images/XnConvert%20CropH.png)
+![Wide](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/XnConvert%20CropH.png)
 
 ### Portrait
 1. Mode: `Width`
-![Height](https://github.com/Anime4000/anime4000.github.io/raw/master/images/XnConvert%20CropW.png)
+![Height](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/XnConvert%20CropW.png)
 
 ## Crop
 After down scale to 512 pixel width or height. Upload to [BIRME](https://www.birme.net/?target_width=512&target_height=512) and crop to your subject.
 
 ### NOTE
 BIRME downscale using **Nearest Neighbor Algorithm** will cause your picture no longer anti-aliased,<br>always downscale with XnConvert: 
-![XnConvert vs BRIME](https://github.com/Anime4000/anime4000.github.io/raw/master/images/XnConvertVsBRIME.png)
+![XnConvert vs BRIME](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/XnConvertVsBRIME.png)
 
 ### Good Cropping
 Waifu is focused and blur background<br>
-![other char background blured](https://github.com/Anime4000/anime4000.github.io/raw/master/images/BIRME_OK1.png)
+![other char background blured](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_OK1.png)
 
 ### Acceptable
 Other character have < 5% in the crop area, try make this few in dataset<br>
-![OK MAYBE](https://github.com/Anime4000/anime4000.github.io/blob/master/images/BIRME_OK2.png) ![50-50](https://github.com/Anime4000/anime4000.github.io/raw/master/images/BIRME_OK3.png)
+![OK MAYBE](https://github.com/Anime4000/anime4000.github.io/blob/master/images/BIRME_OK2.png) ![50-50](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_OK3.png)
 
 ### NO!
 Other character too visible in the crop area, avoid at all cost unless you hardworking and remove it<br>
-![visible eye](https://github.com/Anime4000/anime4000.github.io/raw/master/images/BIRME_NO1.png) ![another char in frame](https://github.com/Anime4000/anime4000.github.io/raw/master/images/BIRME_NO2.png)
+![visible eye](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_NO1.png) ![another char in frame](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_NO2.png)
 
 # Tagging
 This very important step, you need describe each picture what is that, manual tagging is preferred, you can use automatic DeepDanbooru or Waifu Tagger, however automatic tagging can lead to false positive
@@ -140,7 +140,7 @@ To systematically organize subject names for training files, it's important to a
 Look around, find what is most common dress that your waifu is wearing and use it as **default**
 
 ## Example
-![tag](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth_tag.png)
+![tag](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dreambooth_tag.png)
 
 ## Tag Syntax
 Arrange your tag accordingly, where most important (character name) at first tag followed by clothing, expression...
@@ -200,7 +200,7 @@ More tag can be found at [Danbooru](https://danbooru.donmai.us/tags)
 
 ## Dataset Tag Editor
 Use Dataset Tag Editor to speed up tagging process, first step to add character name `gotou hitori`<br>
-![DSTE](https://github.com/Anime4000/anime4000.github.io/raw/master/images/DatasetTagEditor1.png)
+![DSTE](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/DatasetTagEditor1.png)
 
 For starting, load dataset, and go to
 1. **Batch edit caption**
@@ -214,30 +214,32 @@ Now, manually identify your waifu via **Edit Caption of Selected Image**, if wai
 
 ### Save Tagging
 After you done, click **Save all changes** Each picture will have text file along side:<br>
-![FileExplorer](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dataset%20gotou%20hitori.png)
+![FileExplorer](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset%20gotou%20hitori.png)
 
 # Training
 Once you satisfy with your tag, can begin training of your favorite waifu!
 
 ## Create Model
-![DB Create Model](https://github.com/Anime4000/anime4000.github.io/raw/master/images/DB_CreateModel.PNG)
+![DB Create Model](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/DB_CreateModel.PNG)
 
 1. Set a **Name**<br><sup>your model/project name, example: `UltimateWaifuMk1` *Ultimate Waifu Mark 1*</sup>
 2. Choose *Source Checkpoint*<br><sup>Example: `Anything-V3.0-pruned-fp32.ckpt`</sup>
-3. Optional: ☑ `Extract EMA Weights`<br><sup>some ckpt has contain EMA and non-EMA</sup>
-4. Click **Create Model**
+    * - [x] Extract EMA Weights<sup>Optional<br>some ckpt has contain EMA and non-EMA</sup>
+    * - [x] Unfreeze Model<sup>Optional<br>help your training not get replaced with global tag (eg: `1girl`) and improve model training, reduce over-training at cost of some VRAM</sup>
+3. Click ![](https://img.shields.io/badge/-Create%20Model-orange)
 
 ### ⚠ Checkpoint Merger Model
 Avoid using model that has been "Checkpoint Merger" or "Merge Frankenstein", please use original model for better training results.
 
-List known model for anime
-1. WaifuDiffusion
-2. AnythingV3
+### List known model for anime
+* WaifuDiffusion
+* AnythingV3
 
 ## Settings
 ### Basic
 #### General
-If you have 8GB of VRAM:<br>☑ Use LORA
+If you have 8GB of VRAM:
+- [x] Use LORA
 
 #### Intervals
 1. Save Model Frequency (Epochs): `0`
@@ -264,7 +266,7 @@ If you have 8GB of VRAM:<br>☑ Use LORA
 
 ### Advanced
 #### Tuning
-1. ☑ Use 8bit Adam
+1. - [x] Use 8bit Adam
 2. Mixed Precision: `fp16`
 3. Memory Attention: `xformers`
 4. Step Ratio of Text Encoder Training: `0`
@@ -294,14 +296,14 @@ lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer
 Add more concepts with same value.
 
 ## Savings (optional)
-* ☑ Save in `.safetensors` format<br><sup>if you plan to share with internet</sup>
-* ☑ Half Model<br><sup>Model in 2GB size, this might help to reduce your SSD write life-time</sup>
+* - [x] Save in `.safetensors` format<br><sup>if you plan to share with internet</sup>
+* - [x] Half Model<br><sup>Model in 2GB size, this might help to reduce your SSD write life-time</sup>
 
 # Start Training!
 Click **Save Settings** button first!, then click **Train**
 
 Once training is complete, it will produce a report and sanity check, can start trying.
-![DB Train Done](https://github.com/Anime4000/anime4000.github.io/raw/master/images/DB_TrainComp.PNG)
+![DB Train Done](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/DB_TrainComp.PNG)
 
 # Training in Stages
 ## Body Parts
@@ -312,22 +314,22 @@ For 10GB VRAM user (RTX 3080), You can train Text Encoder first, then resume tra
 
 ### Stage 1: Text Encoder
 * Training Steps Per Image (Epochs): `25` - `40`
-* ☑ Use EMA <sup>optional</sup>
-* ❌ Train UNET
+* - [x] Use EMA <sup>optional</sup>
+* - [ ] Train UNET
 * Step Ratio of Text Encoder Training: `1`
 * Clip Skip: `2`
 
 ### Stage 2: UNET
 * Training Steps Per Image (Epochs): `75` - `100`
-* ❌ Use EMA
-* ☑ Train UNET
+* - [ ] Use EMA
+* - [x] Train UNET
 * Step Ratio of Text Encoder Training: `0`
 
 You can do balanced Text Encoder and UNET Epochs (25 + 70), also can do over a little >100 (25 + 100) or (35 + 100)<br>
 All of this you need to find good balance of your subject!
 
 ### Training Results
-![TEnc + EMA 25 Epochs, UNET 75 Epochs](https://github.com/Anime4000/anime4000.github.io/raw/master/images/TEncEMA25_UNET75.png)<br>
+![TEnc + EMA 25 Epochs, UNET 75 Epochs](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/TEncEMA25_UNET75.png)<br>
 With proper Text Encoder training, your **dataset** will be added into UNET rather-then replacing generic tag (eg: `1girl`)
 
 #### Settings Used
@@ -335,32 +337,33 @@ With proper Text Encoder training, your **dataset** will be added into UNET rath
    * Instance Prompt: `1girl, [filewords]`<br><sup>you can omit `1girl` if generic style get replaced</sup>
 * Stage 1
    * `25` Epochs
-   * ☑ Use EMA
-   * ❌ Train UNET
+   * - [x] Use EMA
+   * - [ ] Train UNET
    * Step Ratio of Text Encoder Training: `1`
    * Clip Skip: `2`
 * Stage 2
    * `75` Epochs
-   * ❌ Use EMA
-   * ☑ Train UNET
+   * - [ ] Use EMA
+   * - [x] Train UNET
    * Step Ratio of Text Encoder Training: `0`
 
 ## LoRA + UNET
 ### ⚠ This Part is Work In Progress ⚠
 Training in stages can make the image generation process (txt2img) better by using a more advanced set of rules (higher CFG). A technique called LoRA Text Encoder is a good option to use instead of UNET Text Encoder because it can prevent errors and overfitting.
 
-![LoRA UNET interleaved](https://github.com/Anime4000/anime4000.github.io/raw/master/images/LoRA_UNET_interleaved.png)
+![LoRA UNET interleaved](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/LoRA_UNET_interleaved.png)
 
 Since there is a limit on the amount of memory available (10GB VRAM), using LoRA Text Encoder first can help identify specific phrases and language patterns, and then using UNET in the second stage to apply these patterns to the desired subject.
 
 ### Stage 1: LoRA
-* ☑ Use LoRA
+* - [x] Use LoRA
 * LoRA UNET Learning Rate: `0.0001` - `0.0005`
 * LoRA Text Encoder Learning Rate: `0.00005`
 * Step Ratio of Text Encoder Training: `1`
 
 ### Stage 2: UNET
-* ❌ Use LoRA
+* - [ ] Use LoRA
+* Step Ratio of Text Encoder Training: `0`
 
 # Generate Ckpt
 To compile UNET and LoRA, do this step
@@ -380,7 +383,7 @@ As 2023/01 update, 4 concepts is supported, if you want to train own anime harem
 ### Arrange Dataset
 You can rename this easily by using [Advanced Renamer](https://www.advancedrenamer.com/).
 
-![Folder](https://github.com/Anime4000/anime4000.github.io/raw/master/images/folder_name.PNG)<br>
+![Folder](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/folder_name.PNG)<br>
 Before combine into one folder, make sure each anime waifu at own separate folder
 
 ⚠ All each waifu must same amount of dataset in order interleaving to work, choose carefully.
@@ -388,13 +391,13 @@ Before combine into one folder, make sure each anime waifu at own separate folde
 ⚠ Art style must be consistence!
 
 #### Rename Rule 1
-![ARenamer1](https://github.com/Anime4000/anime4000.github.io/raw/master/images/arename_method1.png)<br>
+![ARenamer1](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/arename_method1.png)<br>
 1. Add Method
 2. New Name
 3. New Name: `<Inc Nr:1>`
 
 #### Rename Rule 2
-![ARename2](https://github.com/Anime4000/anime4000.github.io/raw/master/images/arename_method2.png)<br>
+![ARename2](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/arename_method2.png)<br>
 1. Add Method
 2. Renumber
 3. New Number (increse by 1 for each next waifu)
@@ -402,7 +405,7 @@ Before combine into one folder, make sure each anime waifu at own separate folde
 5. Number Length (how many leading zero you have)
 
 ### Rename It
-![ARename GUI](https://github.com/Anime4000/anime4000.github.io/raw/master/images/arename_gui1.png)
+![ARename GUI](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/arename_gui1.png)
 
 Once you have setup proper rename rules, add dataset along side `.txt` file into, and click **Start batch**
 
@@ -410,7 +413,7 @@ Proceed next waifu, New Number `2`, `3`, ...
 
 ### Example Good Interleaved
 Combine all your waifu into single folder along side `.txt` file, arrange and rename like picture example below
-![DataSetInterleaving](https://github.com/Anime4000/anime4000.github.io/raw/master/images/DataSetInterleaving.png)
+![DataSetInterleaving](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/DataSetInterleaving.png)
 
 # Troubleshoot
 Adjust your total Epochs, Learning Rate and Text Encoder Scale

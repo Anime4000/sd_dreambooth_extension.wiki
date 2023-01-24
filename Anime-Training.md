@@ -51,7 +51,7 @@ In this wiki, show basic steps how to train your own anime `waifu` or `harem`,
 # Limitation
 ![Nvidia TurboCache](https://upload.wikimedia.org/wikipedia/en/c/c6/Turbocache.jpg)
 
-Dreambooth training requires a lot of memory. Linux does not support using a technology called [Nvidia TurboCache](https://en.wikipedia.org/wiki/TurboCache), which allows using system RAM as a memory buffer for graphics. However, CUDA (a technology for programming graphics processing units) is able to use 100% of the VRAM (video memory).
+Dreambooth training requires a lot of memory. Linux does not support using a technology called [Nvidia TurboCache](https://en.wikipedia.org/wiki/TurboCache), which allows using system RAM as a memory buffer for graphics. However, CUDA is able to use ~99% of the VRAM.
 
 # Dataset
 Similar to [ELI5 Training](ELI5-Training#1-create-a-dataset) with different tweaks

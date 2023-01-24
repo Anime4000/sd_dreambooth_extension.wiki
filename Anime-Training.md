@@ -313,7 +313,7 @@ If you plan to train your model in stages, it's best to start with the smaller p
 For 10GB VRAM user (RTX 3080), You can train Text Encoder first, then resume training without Text Encoder
 
 ### Stage 1: Text Encoder
-* Training Steps Per Image (Epochs): `25` - `40`
+* Training Steps Per Image (Epochs): `25` - `50`
 * - [x] Use EMA <sup>optional</sup>
 * - [ ] Train UNET
 * Step Ratio of Text Encoder Training: `1`
@@ -325,7 +325,14 @@ For 10GB VRAM user (RTX 3080), You can train Text Encoder first, then resume tra
 * - [x] Train UNET
 * Step Ratio of Text Encoder Training: `0`
 
-You can do balanced Text Encoder and UNET Epochs (25 + 70), also can do over a little >100 (25 + 100) or (35 + 100)<br>
+### Balance Epoch Stages
+You can do balanced 100% steps for Text Encoder and UNET Epochs (100 = 25 + 75).
+
+Also can do over a little >100% for Stage 1 + Stage 2 Epochs
+* 25 + 100
+* 35 + 100
+* 50 + 100 <sup>If you using **Unfreeze Model**</sup>
+
 All of this you need to find good balance of your subject!
 
 ### Training Results

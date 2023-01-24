@@ -155,56 +155,58 @@ Look around, find what is most common dress that your waifu is wearing and use i
 Arrange your tag accordingly, where most important (character name) at first tag followed by clothing, expression...
 
 ### Example
-| Character Name    | Clothing                   | Face Expression | Action        | Direction             | Camera          |
+| Character Name    | Clothing                   | Face Expression | Action        | Body Direction        | Camera          |
 |-------------------|----------------------------|-----------------|---------------|-----------------------|-----------------|
 | <sup>`gotou hitori`</sup>    | <sup>`black shirt`</sup>              | <sup>`frown`</sup>         | <sup>`standing`</sup>    | <sup>`facing away`</sup>         | <sup>`from above`</sup>    |
 | <sup>`kita ikuyo`</sup>      | <sup>`blue dress`</sup>               | <sup>`smile`</sup>         | <sup>`walking`</sup>     | <sup>`facing to the side`</sup>  | <sup>`from below`</sup>    |
 | <sup>`shiina mahiru`</sup>   | <sup>`school uniform, blazer`</sup>   | <sup>`blush`</sup>         | <sup>`lying`</sup>       | <sup>`facing viewer`</sup>       | <sup>`from behind`</sup>   |
-| <sup>`kubo nagisa`</sup>     | <sup>`school uniform, cardigan`</sup> | <sup>`blush, smile`</sup>  | <sup>`sitting`</sup>     | <sup>`looking at viewer`</sup>  | <sup>`facing viewer`</sup> |
+| <sup>`kubo nagisa`</sup>     | <sup>`school uniform, cardigan`</sup> | <sup>`blush, smile`</sup>  | <sup>`sitting`</sup>     | <sup>`facing back`</sup>  | <sup>`looking at viewer`</sup> |
 
-### ⚠ Generic Tag 
+### ⚠ Generic Tag
 Avoid using generic tag (eg: `1girl`) for your waifu, it may lead to over-fitting cause other waifu become trained dataset
 
-### Face Expression
-List common tag that widely use
-* `smile`
-* `open mouth`
-* `naughty face`
-* `frown`
-* `happy`
+### ⚠ Direction
+Anime Stable Diffusion model doesn't understand Left and Right, mind that since Danbooru Tag doesn't have it!<br>
+<sup>It's possible to introduce own prompt for `left` and `right`, this training will be a big project and many hours of troubleshooting</sup>
 
-### Camera Angle
-List known camera angle, however, direction like Left and Right are not to known
-* `from above`
-* `from below`
-* `from behind`
-* `from side`
+### Common Tag
+* **Face Expression**
+	* `smile`
+	* `open mouth`
+	* `naughty face`
+	* `frown`
+	* `happy`
 
-### Body Direction
-* `facing viewer`
-* `facing away`
-* `facing another`
-* `facing to the side`
-* `facing up`
-* `facing down`
-* `facing back`
+* **Camera Angle**
+	* `from above`
+	* `from below`
+	* `from behind`
+	* `from side`
 
-### Looking at
-* `looking at viewer`
-* `looking back`
-* `looking at another`
-* `looking to the side`
-* `looking away`
-* `looking up`
-* `looking down`
+* **Body Direction**
+	* `facing viewer`
+	* `facing away`
+	* `facing another`
+	* `facing to the side`
+	* `facing up`
+	* `facing down`
+	* `facing back`
 
-### Activity
-*<sup>This optional</sup>*
-* `holding phone`
-* `holding food`
-* `walking`
-* `standing`, `lying`
-* `waving`
+* **Looking at (Face/Head Direction)**
+	* `looking at viewer`
+	* `looking back`
+	* `looking at another`
+	* `looking to the side`
+	* `looking away`
+	* `looking up`
+	* `looking down`
+
+* **Activity**
+	* `holding phone`
+	* `holding food`
+	* `walking`
+	* `standing`, `lying`
+	* `waving`
 
 You can do this `standing, facing away, looking at viewer` to make anime character body away while head look at you
 

@@ -120,7 +120,7 @@ Waifu is focused and blur background<br>
 
 ### Acceptable
 Other character have < 5% in the crop area, try make this few in dataset<br>
-![OK MAYBE](https://github.com/Anime4000/anime4000.github.io/blob/master/images/BIRME_OK2.png) ![50-50](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_OK3.png)
+![OK MAYBE](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_OK2.png) ![50-50](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_OK3.png)
 
 ### NO!
 Other character too visible in the crop area, avoid at all cost unless you hardworking and remove it<br>

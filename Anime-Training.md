@@ -270,7 +270,7 @@ If you have 8GB of VRAM:
    * Body Parts: `0.000002` - `0.000005`
 * LoRA (For 8GB GPU)
    * LoRA UNET Learning Rate: `0.0001`
-   * LoRA ext Encoder Learning Rate: `0.00005`
+   * LoRA Text Encoder Learning Rate: `0.00005`
 
 > ⚠ LoRA is new training engine and replace UNET, more testing against anime is needed
 

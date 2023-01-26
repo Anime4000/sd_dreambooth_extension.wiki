@@ -321,7 +321,14 @@ Once training is complete, it will produce a report and sanity check, can start 
 
 # Training in Stages
 ## Body Parts
-If you plan to train your model in stages, it's best to start with the smaller parts of the body such as legs, fingers, and thighs. Training on these smaller parts first will significantly improve the overall performance of your model without destroying your `waifu`.
+If you plan to train your model in stages, it's best to start with the smaller parts of the body such as `legs`, `fingers`, `thighs`, `...`. Training on these smaller parts first will significantly improve the overall performance of your model without destroying your `waifu`.
+
+## Face + Body
+Try get many full body as possible, if source image from a screenshot, stitches related image like this:
+![stitches_nagisa](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/stitches_nagisa.png)
+
+Avoid to have splitting frame, instead try to merge it with gradient to make it look blend:
+![stitches_mahiru](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/stitches_mahiru-blender.png)
 
 ## TEnc + UNET
 For 10GB VRAM user (RTX 3080), You can train Text Encoder first, then resume training without Text Encoder
@@ -385,6 +392,9 @@ Since there is a limit on the amount of memory available (10GB VRAM), using LoRA
 ### Stage 2: UNET
 * - [ ] Use LoRA
 * Step Ratio of Text Encoder Training: `0`
+
+## Interleaving Training
+Interleaving training (25 epoch Text Encoder, 25 epoch UNET, ... = 100 or more) can help gradually improve your model before become over-trained and over-fitting.
 
 # Generate Ckpt
 To compile UNET and LoRA, do this step

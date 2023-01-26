@@ -18,6 +18,7 @@ In this wiki, show basic steps how to train your own anime `waifu` or `harem`,
      * [[Good|Anime-Training#good-cropping]]
      * [[Acceptable|Anime-Training#acceptable-1]]
      * [[Bad|Anime-Training#no]]
+   * [[Stitches|Stitches]]
 3. [[Tagging|Anime-Training#tagging]]
    * [[Example|Anime-Training#example]]
    * [[Dataset Tag Editor|Anime-Training#dataset-tag-editor]]
@@ -28,6 +29,7 @@ In this wiki, show basic steps how to train your own anime `waifu` or `harem`,
 5. [[Training in Stages|Anime-Training#training-in-stages]]
    * [[TEnc + UNET|Anime-Training#TEnc--unet]]
    * [[LoRA + UNET|Anime-Training#lora--unet]]
+   * [[Interleaving Training|Anime-Training#interleaving-training]]
 6. [[Generate CKPT|Anime-Training#generate-ckpt]]
 7. [[Multi Concepts|Anime-Training#multi-concepts]] <sup>create your own harem world</sup>
 8. [[Troubleshoot|Anime-Training#troubleshoot]]
@@ -132,6 +134,15 @@ Other character too visible in the crop area<br>
 ![another char in frame](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_NO2.png)<br>
 Character too close will cause your model lose variation!<br>
 ![Close-up](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_NO3.png)
+
+## Stitches
+Try get many full body as possible, if source image from a screenshot, stitches related image like this:
+![stitches_nagisa](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/stitches_nagisa.png)
+
+Avoid to have splitting frame, instead try to merge it with gradient to make it look blend:
+![stitches_mahiru](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/stitches_mahiru-blender.png)
+
+⚠️ This way, Dreambooth able to understand whole character it's uniform, clothes, dress, skirt, etc. Merging become one is highly recommended!
 
 # Tagging
 This very important step, you need describe each picture what is that, manual tagging is preferred, you can use automatic DeepDanbooru or Waifu Tagger, however automatic tagging can lead to false positive
@@ -322,13 +333,6 @@ Once training is complete, it will produce a report and sanity check, can start 
 # Training in Stages
 ## Body Parts
 If you plan to train your model in stages, it's best to start with the smaller parts of the body such as `legs`, `fingers`, `thighs`, `...`. Training on these smaller parts first will significantly improve the overall performance of your model without destroying your `waifu`.
-
-## Face + Body
-Try get many full body as possible, if source image from a screenshot, stitches related image like this:
-![stitches_nagisa](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/stitches_nagisa.png)
-
-Avoid to have splitting frame, instead try to merge it with gradient to make it look blend:
-![stitches_mahiru](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/stitches_mahiru-blender.png)
 
 ## TEnc + UNET
 For 10GB VRAM user (RTX 3080), You can train Text Encoder first, then resume training without Text Encoder

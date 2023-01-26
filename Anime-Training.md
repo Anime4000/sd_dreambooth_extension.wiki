@@ -18,7 +18,7 @@ In this wiki, show basic steps how to train your own anime `waifu` or `harem`,
      * [[Good|Anime-Training#good-cropping]]
      * [[Acceptable|Anime-Training#acceptable-1]]
      * [[Bad|Anime-Training#no]]
-   * [[Stitches|Stitches]]
+   * [[Stitches|Anime-Training#Stitches]]
 3. [[Tagging|Anime-Training#tagging]]
    * [[Example|Anime-Training#example]]
    * [[Dataset Tag Editor|Anime-Training#dataset-tag-editor]]

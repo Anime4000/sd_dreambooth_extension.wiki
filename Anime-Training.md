@@ -259,6 +259,7 @@ Avoid using model that has been "Checkpoint Merger" or "Merge Frankenstein", ple
 ### List known model for anime
 * WaifuDiffusion
 * AnythingV3
+* NovelAI
 
 ## Settings
 ### Basic
@@ -457,7 +458,8 @@ Overfitting occurs when a model becomes too specific to the training data and do
 
 One way to prevent overfitting is to use a limited number of classes in the training dataset, around 2 to 10 classes, this can make the model simpler and more general, and thus less prone to overfitting.
 
-Class Images Per Instance Image: `2` - `10`
+Prior Loss Weight: `0.25` - `0.35` (`0.3`) <sup>higher the number, more towards to class image instead of dataset</sup>
+Class Images Per Instance Image: `1` - `10`
 
 ## Over-training
 Overtraining occurs when a model is trained for too long, or with too much data, and it starts to perform poorly on new, unseen data. The model has "memorized" the training data and is no longer able to generalize to new situations.

@@ -339,7 +339,7 @@ If you plan to train your model in stages, it's best to start with the smaller p
 For 10GB VRAM user (RTX 3080), You can train Text Encoder first, then resume training without Text Encoder
 
 ### Stage 1: Text Encoder
-* Training Steps Per Image (Epochs): `25` - `50`
+* Training Steps Per Image (Epochs): `20` - `50`
 * - [x] Use EMA <sup>optional</sup>
 * - [ ] Train UNET
 * Step Ratio of Text Encoder Training: `1`
@@ -425,6 +425,8 @@ Before combine into one folder, make sure each anime waifu at own separate folde
 ⚠ All each waifu must same amount of dataset in order interleaving to work, choose carefully.
 
 ⚠ Art style must be consistence!
+
+⚠ It's recommended to use Concepts (Training Partition)
 
 #### Rename Rule 1
 ![ARenamer1](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/arename_method1.png)<br>

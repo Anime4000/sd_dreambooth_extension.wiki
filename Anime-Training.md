@@ -349,6 +349,7 @@ For 10GB VRAM user (RTX 3080), You can train Text Encoder first, then resume tra
 * Training Steps Per Image (Epochs): `75` - `100`
 * - [ ] Use EMA
 * - [x] Train UNET
+* - [x] **Freeze CLIP Normalization Layers** <sup>This can prevent body parts get amputated</sup>
 * Step Ratio of Text Encoder Training: `0`
 
 ### Balance Epoch Stages
@@ -357,9 +358,6 @@ You can do balanced 100% steps for Text Encoder and UNET Epochs (100 = 25 + 75).
 Also can do over a little >100% for Stage 1 + Stage 2 Epochs
 * 25 + 100
 * 35 + 100
-* 50 + 100 <sup>If you using **Unfreeze Model**</sup>
-
-All of this you need to find good balance of your subject!
 
 ### Training Results
 ![TEnc + EMA 25 Epochs, UNET 75 Epochs](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/TEncEMA25_UNET75.png)<br>
@@ -379,6 +377,39 @@ With proper Text Encoder training, your **dataset** will be added into UNET rath
    * - [ ] Use EMA
    * - [x] Train UNET
    * Step Ratio of Text Encoder Training: `0`
+
+### Triple Stage
+Involve 3 stage training to increase model quality and prevent from over-fitting:
+
+* Stage 1: Text Encoder
+   * Training Steps Per Image (Epochs): `40`
+   * - [ ] Use EMA
+   * - [ ] Train UNET
+   * - [ ] Freeze CLIP Normalization Layers
+   * Step Ratio of Text Encoder Training: `1`
+   * Clip Skip: `2`
+
+* Stage 2: UNET
+   * Training Steps Per Image (Epochs): `60`
+   * - [ ] Use EMA
+   * - [x] Train UNET
+   * - [x] Freeze CLIP Normalization Layers
+   * Step Ratio of Text Encoder Training: `0`
+   * Clip Skip: `2`
+
+* Stage 3: Text Encoder (Finalized)
+   * Training Steps Per Image (Epochs): `10`
+   * - [ ] Use EMA
+   * - [ ] Train UNET
+   * - [ ] Freeze CLIP Normalization Layers
+   * Step Ratio of Text Encoder Training: `1`
+   * Clip Skip: `2`
+
+#### Results
+Training results on single concepts with multiple art style in stack (not interleaved)
+![riko0202 art style](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/txt2img02.png)
+
+All of this you need to find good balance of your subject!
 
 ## LoRA + UNET
 ### ⚠ This Part is Work In Progress ⚠

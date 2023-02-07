@@ -154,6 +154,7 @@ Make sure no bad dataset, having one will cause your final model produce bad res
 ![Smooth Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged-fix.png)
 ### Bad Results
 ![hitori gotou bad set](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_bad.png)
+
 ⚠ Always preprocess your dataset, especially **screencap**
 
 # Tagging

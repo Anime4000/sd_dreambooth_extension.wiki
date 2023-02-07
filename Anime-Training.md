@@ -1,3 +1,4 @@
+
 # Preamble
 In this wiki, show basic steps how to train your own anime `waifu` or `harem`,
 
@@ -20,6 +21,7 @@ In this wiki, show basic steps how to train your own anime `waifu` or `harem`,
      * [[Bad|Anime-Training#no]]
    * [[Stitches|Anime-Training#Stitches]]
    * [[Example Bad Dataset|Anime-Training#example-bad-dataset]]
+   * [[Character vs Art Style|Anime-Training#character-vs-art-style]]
 3. [[Tagging|Anime-Training#tagging]]
    * [[Example|Anime-Training#example]]
    * [[Dataset Tag Editor|Anime-Training#dataset-tag-editor]]
@@ -87,22 +89,21 @@ Think of Dreambooth as an employee that is learning from your dataset. Don't giv
 Check every picture manually make sure picture fall into **Good Source** category and few Acceptable!
 
 ## Upscale
-If your source from a screenshot, or low resolution JPEG, you need upscale it first to reduce compression artifacts, using build-in upscaler at **Extra** tab inside Stable Diffusion WebUI, and choose **R-ESRGAN 4x+ Anime6B** at `2.5`<br>
+If your source from a screenshot, or low resolution JPEG, you need upscale it first to reduce compression artifacts, using build-in upscaler at **Extra** tab inside Stable Diffusion WebUI, and choose **R-ESRGAN 4x+ Anime6B** at `1` to `2` <br>
 ![SDWebUI_ExtraTab.PNG](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/SDWebUI_ExtraTab.PNG)
-
 ⚠ Using `4` times upscale can lead to thick art line, downscale will be issue!
 
 ## Downscale
-⚠ All picture must be downscale!
+⚠ With latest Dreambooth Extension, you can skip this downscale step, Dreambooth ImageBucket will downscale do it for you automatically and beautifully, if you feel not safe because of these reasons, proceed:
 1. Hide bad upscale
 2. Reduce art line thickness
 3. Eliminate compression artifact
 4. Making it look sharp
 
 Use [XnConvert](https://www.xnview.com/en/xnconvert/#downloads) to properly downscale at highest quality. Do not mix Wide and Portrait in the input files, process Wide or Portrait first...
-1. `Add action` > `Image` > `Resize`
-2. Enlarge/Reduce: `Always`
-3. Resample: `Lanczos2` (like 8x anti-aliasing)
+5. `Add action` > `Image` > `Resize`
+6. Enlarge/Reduce: `Always`
+7. Resample: `Lanczos2` (like 8x anti-aliasing)
 
 ### Wide Screen
 1. Mode: `Height`
@@ -148,12 +149,12 @@ Avoid to have splitting frame, instead try to merge it with gradient to make it 
 ## Example Bad Dataset
 Make sure no bad dataset, having one will cause your final model produce bad results
 
-### Jagged vs Upscale 1X Dataset
+### RAW vs R-ESRGAN 4x+ Anime6B
 ![Jagged Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged.png)
 ![Smooth Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged-fix.png)
-
 ### Bad Results
 ![hitori gotou bad set](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_bad.png)
+⚠ Always preprocess your dataset, especially **screencap**
 
 # Tagging
 This very important step, you need describe each picture what is that, manual tagging is preferred, you can use automatic DeepDanbooru or Waifu Tagger, however automatic tagging can lead to false positive
@@ -234,6 +235,26 @@ You can do this `standing, facing away, looking at viewer` to make anime charact
 
 More tag can be found at [Danbooru](https://danbooru.donmai.us/tags)
 
+## Character vs Art Style
+### Character
+For Stable Diffusion recognized your character, make sure use:
+1. **Same**
+	* **Character**
+	* **Art Style**
+2. **Different**
+	* **Face Expression**
+	* **Background**
+	* **Everything**
+
+### Art Style
+For For Stable Diffusion recognized your art style, makes sure: 
+1. **Same Art Style**
+2. **Different**
+	* **Character**
+	* **Face Expression**
+	* **Background**
+	* **Everything**
+
 ## Dataset Tag Editor
 Use Dataset Tag Editor to speed up tagging process, first step to add character name `gotou hitori`<br>
 ![DSTE](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/DatasetTagEditor1.png)
@@ -262,7 +283,7 @@ Once you satisfy with your tag, can begin training of your favorite waifu!
 2. Choose *Source Checkpoint*<br><sup>Example: `Anything-V3.0-pruned-fp32.ckpt`</sup>
     * - [x] Extract EMA Weights <sup>Optional<br>some ckpt has contain EMA and non-EMA</sup>
     * - [x] Unfreeze Model <sup>Optional<br>help your training not get replaced with global tag (eg: `1girl`) and improve model training, reduce over-training at cost of some VRAM</sup>
-3. Click ![](https://img.shields.io/badge/-Create%20Model-orange)
+3. Click ![](https://img.shields.io/badge/-Create%20Model-orange) button
 
 ### ⚠ Checkpoint Merger Model
 Avoid using model that has been "Checkpoint Merger" or "Merge Frankenstein", please use original model for better training results.

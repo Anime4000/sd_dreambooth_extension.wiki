@@ -146,17 +146,6 @@ Avoid to have splitting frame, instead try to merge it with gradient to make it 
 
 ⚠️ This way, Dreambooth able to understand whole character it's uniform, clothes, dress, skirt, etc. Merging become one is highly recommended!
 
-## Example Bad Dataset
-Make sure no bad dataset, having one will cause your final model produce bad results
-
-### RAW vs R-ESRGAN 4x+ Anime6B
-![Jagged Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged.png)
-![Smooth Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged-fix.png)
-### Bad Results
-![hitori gotou bad set](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_bad.png)
-
-⚠ Always preprocess your dataset, especially **screencap**
-
 ## Character vs Art Style
 [![Char x Style](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/xyz_grid-0000-1748073161.jpg)](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/xyz_grid-0000-1748073161.png)
 
@@ -182,6 +171,23 @@ For For Stable Diffusion recognized your art style, makes sure:
 	* **Face Expression**
 	* **Background**
 	* **Everything**
+
+## Bad Dataset
+Make sure no bad dataset, having one will cause your final model produce bad results
+
+### Bad Finger
+![finger ded](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/z_bad%20art%201.png)
+![finger bad](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/z_bad%20art%202.png)
+
+⚠ Always remove bad drawing from dataset!
+
+### RAW vs R-ESRGAN 4x+ Anime6B
+![Jagged Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged.png)
+![Smooth Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged-fix.png)
+### Bad Results
+![hitori gotou bad set](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_bad.png)
+
+⚠ Always preprocess your dataset, especially **screencap**
 
 # Tagging
 This very important step, you need describe each picture what is that, manual tagging is preferred, you can use automatic DeepDanbooru or Waifu Tagger, however automatic tagging can lead to false positive

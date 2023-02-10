@@ -256,6 +256,9 @@ For For Stable Diffusion recognized your art style, makes sure:
 	* **Background**
 	* **Everything**
 
+### Example
+[![Char x Style](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/xyz_grid-0000-1748073161.jpg)](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/xyz_grid-0000-1748073161.png)
+
 ## Dataset Tag Editor
 Use Dataset Tag Editor to speed up tagging process, first step to add character name `gotou hitori`<br>
 ![DSTE](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/DatasetTagEditor1.png)

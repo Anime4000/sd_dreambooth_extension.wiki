@@ -157,6 +157,32 @@ Make sure no bad dataset, having one will cause your final model produce bad res
 
 ⚠ Always preprocess your dataset, especially **screencap**
 
+## Character vs Art Style
+[![Char x Style](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/xyz_grid-0000-1748073161.jpg)](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/xyz_grid-0000-1748073161.png)
+
+### Character
+![Char X Art 1](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/char-x-art1.png)
+
+For Stable Diffusion recognized your character, make sure use:
+1. **Same**
+	* **Character**
+	* **Art Style**
+2. **Different**
+	* **Face Expression**
+	* **Background**
+	* **Everything**
+
+### Art Style
+![Char X Art 2](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/char-x-art2.png)
+
+For For Stable Diffusion recognized your art style, makes sure: 
+1. **Same Art Style**
+2. **Different**
+	* **Character**
+	* **Face Expression**
+	* **Background**
+	* **Everything**
+
 # Tagging
 This very important step, you need describe each picture what is that, manual tagging is preferred, you can use automatic DeepDanbooru or Waifu Tagger, however automatic tagging can lead to false positive
 
@@ -235,29 +261,6 @@ Anime Stable Diffusion model doesn't understand Left and Right, mind that since 
 You can do this `standing, facing away, looking at viewer` to make anime character body away while head look at you
 
 More tag can be found at [Danbooru](https://danbooru.donmai.us/tags)
-
-## Character vs Art Style
-### Character
-For Stable Diffusion recognized your character, make sure use:
-1. **Same**
-	* **Character**
-	* **Art Style**
-2. **Different**
-	* **Face Expression**
-	* **Background**
-	* **Everything**
-
-### Art Style
-For For Stable Diffusion recognized your art style, makes sure: 
-1. **Same Art Style**
-2. **Different**
-	* **Character**
-	* **Face Expression**
-	* **Background**
-	* **Everything**
-
-### Example
-[![Char x Style](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/xyz_grid-0000-1748073161.jpg)](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/xyz_grid-0000-1748073161.png)
 
 ## Dataset Tag Editor
 Use Dataset Tag Editor to speed up tagging process, first step to add character name `gotou hitori`<br>

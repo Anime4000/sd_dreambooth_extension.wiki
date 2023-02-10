@@ -21,21 +21,21 @@ In this wiki, show basic steps how to train your own anime `waifu` or `harem`,
      * [[Bad|Anime-Training#no]]
    * [[Stitches|Anime-Training#Stitches]]
    * [[Example Bad Dataset|Anime-Training#example-bad-dataset]]
-   * [[Character vs Art Style|Anime-Training#character-vs-art-style]]
 3. [[Tagging|Anime-Training#tagging]]
    * [[Example|Anime-Training#example]]
    * [[Dataset Tag Editor|Anime-Training#dataset-tag-editor]]
-4. [[Training|Anime-Training#training]]
+4. [[Character vs Art Style|Anime-Training#character-vs-art-style]]
+5. [[Training|Anime-Training#training]]
    * [[Create Model|Anime-Training#create-model]]
    * [[Settings|Anime-Training#settings]]
    * [[Concepts|Anime-Training#concepts]]
-5. [[Training in Stages|Anime-Training#training-in-stages]]
+6. [[Training in Stages|Anime-Training#training-in-stages]]
    * [[TEnc + UNET|Anime-Training#TEnc--unet]]
    * [[LoRA + UNET|Anime-Training#lora--unet]]
    * [[Interleaving Training|Anime-Training#interleaving-training]]
-6. [[Generate CKPT|Anime-Training#generate-ckpt]]
-7. [[Multi Concepts|Anime-Training#multi-concepts]] <sup>create your own harem world</sup>
-8. [[Troubleshoot|Anime-Training#troubleshoot]]
+7. [[Generate CKPT|Anime-Training#generate-ckpt]]
+8. [[Multi Concepts|Anime-Training#multi-concepts]] <sup>create your own harem world</sup>
+9. [[Troubleshoot|Anime-Training#troubleshoot]]
    * [[Over Fitting|Anime-Training#over-fitting]]
    * [[Over Training|Anime-Training#over-training]]
    * [[Under Training|Anime-Training#under-training]]
@@ -145,32 +145,6 @@ Avoid to have splitting frame, instead try to merge it with gradient to make it 
 ![stitches_mahiru](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/stitches_mahiru-blender.png)
 
 ⚠️ This way, Dreambooth able to understand whole character it's uniform, clothes, dress, skirt, etc. Merging become one is highly recommended!
-
-## Character vs Art Style
-[![Char x Style](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/xyz_grid-0000-1748073161.jpg)](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/xyz_grid-0000-1748073161.png)
-
-### Character
-![Char X Art 1](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/char-x-art1.png)
-
-For Stable Diffusion recognized your character, make sure use:
-1. **Same**
-	* **Character**
-	* **Art Style**
-2. **Different**
-	* **Face Expression**
-	* **Background**
-	* **Everything**
-
-### Art Style
-![Char X Art 2](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/char-x-art2.png)
-
-For For Stable Diffusion recognized your art style, makes sure: 
-1. **Same Art Style**
-2. **Different**
-	* **Character**
-	* **Face Expression**
-	* **Background**
-	* **Everything**
 
 ## Bad Dataset
 Make sure no bad dataset, having one will cause your final model produce bad results
@@ -285,6 +259,38 @@ Now, manually identify your waifu via **Edit Caption of Selected Image**, if wai
 ### Save Tagging
 After you done, click **Save all changes** Each picture will have text file along side:<br>
 ![FileExplorer](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset%20gotou%20hitori.png)
+
+# Character vs Art Style
+[![Char x Style](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/xyz_grid-0000-1748073161.jpg)](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/xyz_grid-0000-1748073161.png)
+
+## Character
+![Char X Art 1](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/char-x-art1.png)
+
+For Stable Diffusion recognized your character, make sure use:
+1. **Same**
+	* **Character**
+	* **Art Style**
+	* `[filewords]` tag just character name followed by additional tag
+2. **Different**
+	* **Face Expression**
+	* **Background**
+	* **Everything**
+
+## Art Style
+![Char X Art 2](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/char-x-art2.png)
+
+For Stable Diffusion recognized your art style, makes sure: 
+1. **Same Art Style**
+	* `[filewords]` tag just artist name is sufficient
+2. **Different**
+	* **Character**
+	* **Face Expression**
+	* **Background**
+	* **Everything**
+
+## Default
+⚠ It's possible to change default art style by adding `1girl` or `1boy` before `artist name`, example: `1girl, myowa`<br>
+⚠ It's possible to mix and match multiple art style into new one, simply use `1girl` without artist name
 
 # Training
 Once you satisfy with your tag, can begin training of your favorite waifu!

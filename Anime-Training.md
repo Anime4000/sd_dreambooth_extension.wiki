@@ -91,6 +91,7 @@ Check every picture manually make sure picture fall into **Good Source** categor
 ## Upscale
 If your source from a screenshot, or low resolution JPEG, you need upscale it first to reduce compression artifacts, using build-in upscaler at **Extra** tab inside Stable Diffusion WebUI, and choose **R-ESRGAN 4x+ Anime6B** at `1` to `2` <br>
 ![SDWebUI_ExtraTab.PNG](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/SDWebUI_ExtraTab.PNG)
+
 ⚠ Using `4` times upscale can lead to thick art line, downscale will be issue!
 
 ## Downscale
@@ -101,9 +102,10 @@ If your source from a screenshot, or low resolution JPEG, you need upscale it fi
 4. Making it look sharp
 
 Use [XnConvert](https://www.xnview.com/en/xnconvert/#downloads) to properly downscale at highest quality. Do not mix Wide and Portrait in the input files, process Wide or Portrait first...
-5. `Add action` > `Image` > `Resize`
-6. Enlarge/Reduce: `Always`
-7. Resample: `Lanczos2` (like 8x anti-aliasing)
+
+1. `Add action` > `Image` > `Resize`
+2. Enlarge/Reduce: `Always`
+3. Resample: `Lanczos2` (like 8x anti-aliasing)
 
 ### Wide Screen
 1. Mode: `Height`

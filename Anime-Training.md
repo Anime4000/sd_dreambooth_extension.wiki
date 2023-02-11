@@ -313,23 +313,23 @@ Avoid using model that has been "Checkpoint Merger" or "Merge Frankenstein", ple
 * NovelAI
 
 ## Settings
-### Basic
+## Basic
 ![DB Basic](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/db_sc1.png)
 
-#### General
+### General
 If you have 8GB of VRAM:
 - [x] Use LORA
 
-#### Intervals
+### Intervals
 1. Save Model Frequency (Epochs): `0`
 2. Save Preview(s) Frequency (Epochs): `0`
 
-#### Batching
+### Batching
 *If you have more VRAM >10GB, increase both value can speed up your training!*
 1. Batch Size: `2`
 2. Gradient Accumulation Steps: `2`
 
-#### Learning Rate
+### Learning Rate
 ![DB LR](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/db_sc2.png)
 
 * Learning Rate
@@ -342,12 +342,12 @@ If you have 8GB of VRAM:
 > ⚠ LoRA is new training engine and replace UNET, more testing against anime is needed
 
 
-#### Image Processing
+### Image Processing
 ![DB Image Processing](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/db_sc3.png)
 
 * Sanity Sample Prompt: `masterpiece, best quality, 1girl`
 
-### Advanced
+## Advanced
 ![DB Advance](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/db_sc4.png)
 
 #### Tuning

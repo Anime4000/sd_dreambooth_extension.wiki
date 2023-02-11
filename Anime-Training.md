@@ -1,6 +1,6 @@
 
 # Preamble
-In this wiki, show basic steps how to train your own anime `waifu` or `harem`,
+In this wiki, show basic steps how to train your own anime `waifu` or `harem`. Still in WIP and many thing need to update, test, and experiment.
 
 ## Table of Content
 1. [[Prerequisite|Anime-Training#prerequisite]]

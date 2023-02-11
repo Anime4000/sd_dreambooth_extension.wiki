@@ -314,6 +314,8 @@ Avoid using model that has been "Checkpoint Merger" or "Merge Frankenstein", ple
 
 ## Settings
 ### Basic
+![DB Basic](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/db_sc1.png)
+
 #### General
 If you have 8GB of VRAM:
 - [x] Use LORA
@@ -328,6 +330,8 @@ If you have 8GB of VRAM:
 2. Gradient Accumulation Steps: `2`
 
 #### Learning Rate
+![DB LR](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/db_sc2.png)
+
 * Learning Rate
    * Character: `0.000002`
    * Body Parts: `0.000002` - `0.000005`
@@ -339,9 +343,13 @@ If you have 8GB of VRAM:
 
 
 #### Image Processing
+![DB Image Processing](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/db_sc3.png)
+
 * Sanity Sample Prompt: `masterpiece, best quality, 1girl`
 
 ### Advanced
+![DB Advance](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/db_sc4.png)
+
 #### Tuning
 1. - [x] Use 8bit Adam
 2. Mixed Precision: `fp16`

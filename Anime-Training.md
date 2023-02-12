@@ -356,10 +356,10 @@ If you have a graphics card with more than 10GB of VRAM (Video Random Access Mem
 In Dreambooth, anime characters are treated as objects. When training a model to generate images of anime characters, it's important to choose an appropriate learning rate, which controls the speed at which the model updates its parameters during training. A good starting point for the learning rate in this scenario is 1e-6 or 0.000001. This low value helps ensure that the model updates its parameters slowly and steadily, reducing the risk of overshooting a good solution or becoming stuck in a suboptimal one. The precise value of the learning rate will depend on the specifics of your training data and model, but starting with a value of 1e-6 or 0.000001 is a good place to begin.
 
 #### LoRA (For 8GB GPU)
-*LoRA UNET Learning Rate:* `0.0001`
-*LoRA Text Encoder Learning Rate:* `0.00005`
+1. *LoRA UNET Learning Rate:* `0.0001`
+2. *LoRA Text Encoder Learning Rate:* `0.00005`
 
-> ⚠ LoRA is new training engine and replace UNET, more testing against anime is needed
+⚠ LoRA is new training engine and replace UNET, more testing against anime is needed!
 
 ### Image Processing
 ![DB Image Processing](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/db_sc3.png)

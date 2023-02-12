@@ -671,4 +671,6 @@ When training deep learning models, it is important to have enough memory (VRAM)
 Having a GPU with 12GB or more of VRAM, such as the RTX 3060 12GB, RTX 3080 12GB, RTX 4080 16GB, can help prevent issues such as out of memory (OOM) errors, under-training, over-training, and over-fitting.
 
 ### Solution
-Buy new Nvidia GPU that has more than 12GB VRAM!
+1. Use LoRA
+2. Train in Stages for 10GB VRAM user
+3. Buy new Nvidia GPU that has more than 12GB VRAM!

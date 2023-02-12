@@ -624,7 +624,7 @@ Adjust your total Epochs, Learning Rate and Text Encoder Scale
 * Class Images Per Instance Image: `1` - `10`
 
 ## Over-fitting
-Overfitting occurs when a model becomes too specific to the training data and does not generalize well to new data. One way to prevent overfitting is to use a limited number of classes in the training dataset.
+Overfitting occurs when a model becomes too specific to the training data and does not generalize well to new data.
 
 One way to prevent overfitting is to use a limited number of classes in the training dataset, around 2 to 10 classes, this can make the model simpler and more general, and thus less prone to overfitting.
 

@@ -573,50 +573,48 @@ The following is an example of a JSON file. By using this file format, you can a
 ⚠️ Please [validate your JSON file](https://codebeautify.org/jsonvalidator) before using it
 
 ```json
-{
-	"concepts_list": [
-		{
-			"class_data_dir": "",
-			"class_guidance_scale": 12,
-			"class_infer_steps": 40,
-			"class_negative_prompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name",
-			"class_prompt": "1girl, bob cut, blonde hair, red eyes, red blazer",
-			"class_token": "",
-			"instance_data_dir": "E:\\dataset\\_FallenAngel\\Anime\\Nishikigi Chisato",
-			"instance_prompt": "[filewords]",
-			"instance_token": "",
-			"is_valid": true,
-			"n_save_sample": 1,
-			"num_class_images_per": 0,
-			"sample_seed": 420420,
-			"save_guidance_scale": 12,
-			"save_infer_steps": 40,
-			"save_sample_negative_prompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name",
-			"save_sample_prompt": "masterpiece, best quality, 1girl, [filewords]",
-			"save_sample_template": ""
-		},
-		{
-			"class_data_dir": "",
-			"class_guidance_scale": 12,
-			"class_infer_steps": 40,
-			"class_negative_prompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name",
-			"class_prompt": "1girl, long hair, black hair, purple eyes, open jacket",
-			"class_token": "",
-			"instance_data_dir": "E:\\dataset\\_FallenAngel\\Anime\\Inoue Takina",
-			"instance_prompt": "[filewords]",
-			"instance_token": "",
-			"is_valid": true,
-			"n_save_sample": 1,
-			"num_class_images_per": 0,
-			"sample_seed": 420420,
-			"save_guidance_scale": 12,
-			"save_infer_steps": 40,
-			"save_sample_negative_prompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name",
-			"save_sample_prompt": "masterpiece, best quality, 1girl, [filewords]",
-			"save_sample_template": ""
-		}
-	]
-}
+[
+	{
+		"class_data_dir": "",
+		"class_guidance_scale": 12,
+		"class_infer_steps": 40,
+		"class_negative_prompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name",
+		"class_prompt": "1girl, bob cut, blonde hair, red eyes, red blazer",
+		"class_token": "",
+		"instance_data_dir": "E:\\dataset\\_FallenAngel\\Anime\\Nishikigi Chisato",
+		"instance_prompt": "[filewords]",
+		"instance_token": "",
+		"is_valid": true,
+		"n_save_sample": 1,
+		"num_class_images_per": 0,
+		"sample_seed": 420420,
+		"save_guidance_scale": 12,
+		"save_infer_steps": 40,
+		"save_sample_negative_prompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name",
+		"save_sample_prompt": "masterpiece, best quality, 1girl, [filewords]",
+		"save_sample_template": ""
+	},
+	{
+		"class_data_dir": "",
+		"class_guidance_scale": 12,
+		"class_infer_steps": 40,
+		"class_negative_prompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name",
+		"class_prompt": "1girl, long hair, black hair, purple eyes, open jacket",
+		"class_token": "",
+		"instance_data_dir": "E:\\dataset\\_FallenAngel\\Anime\\Inoue Takina",
+		"instance_prompt": "[filewords]",
+		"instance_token": "",
+		"is_valid": true,
+		"n_save_sample": 1,
+		"num_class_images_per": 0,
+		"sample_seed": 420420,
+		"save_guidance_scale": 12,
+		"save_infer_steps": 40,
+		"save_sample_negative_prompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name",
+		"save_sample_prompt": "masterpiece, best quality, 1girl, [filewords]",
+		"save_sample_template": ""
+	}
+]
 ```
 
 # Troubleshoot

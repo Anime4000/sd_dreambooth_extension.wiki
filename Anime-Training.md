@@ -505,45 +505,63 @@ To compile UNET and LoRA, do this step
 Before clicking **Save Settings**, adjust your desire **Lora Weight**
 
 # Multi Concepts
-As 2023/01 update, 4 concepts is supported, if you want to train own anime harem, there are way to do that...
+![Multi Concepts](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/use_concept_list.png)
 
-## Interleaving Dataset
-### Arrange Dataset
-You can rename this easily by using [Advanced Renamer](https://www.advancedrenamer.com/).
+As issue [#916](https://github.com/d8ahazard/sd_dreambooth_extension/pull/916), you can use **Concepts List** to train multiple concepts, this generally better control and it will train in partition.
 
-![Folder](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/folder_name.PNG)<br>
-Before combine into one folder, make sure each anime waifu at own separate folder
+No need to do **Interleaving Dataset**
 
-⚠ All each waifu must same amount of dataset in order interleaving to work, choose carefully.
+## JSON
+Here an example JSON file, you can add as many as possible, you get the gist how to make it.
 
-⚠ Art style must be consistence!
+⚠️ Please [validate your JSON file](https://codebeautify.org/jsonvalidator) before using it
 
-⚠ It's recommended to use Concepts (Training Partition)
-
-#### Rename Rule 1
-![ARenamer1](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/arename_method1.png)<br>
-1. Add Method
-2. New Name
-3. New Name: `<Inc Nr:1>`
-
-#### Rename Rule 2
-![ARename2](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/arename_method2.png)<br>
-1. Add Method
-2. Renumber
-3. New Number (increse by 1 for each next waifu)
-4. Skip (how many waifu you have)
-5. Number Length (how many leading zero you have)
-
-### Rename It
-![ARename GUI](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/arename_gui1.png)
-
-Once you have setup proper rename rules, add dataset along side `.txt` file into, and click **Start batch**
-
-Proceed next waifu, New Number `2`, `3`, ...
-
-### Example Good Interleaved
-Combine all your waifu into single folder along side `.txt` file, arrange and rename like picture example below
-![DataSetInterleaving](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/DataSetInterleaving.png)
+```json
+{
+	"concepts_list": [
+		{
+			"class_data_dir": "",
+			"class_guidance_scale": 12,
+			"class_infer_steps": 40,
+			"class_negative_prompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name",
+			"class_prompt": "1girl, bob cut, blonde hair, red eyes, red blazer",
+			"class_token": "",
+			"instance_data_dir": "E:\\dataset\\_FallenAngel\\Anime\\Nishikigi Chisato",
+			"instance_prompt": "[filewords]",
+			"instance_token": "",
+			"is_valid": true,
+			"n_save_sample": 1,
+			"num_class_images_per": 0,
+			"sample_seed": 420420,
+			"save_guidance_scale": 12,
+			"save_infer_steps": 40,
+			"save_sample_negative_prompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name",
+			"save_sample_prompt": "masterpiece, best quality, 1girl, [filewords]",
+			"save_sample_template": ""
+		},
+		{
+			"class_data_dir": "",
+			"class_guidance_scale": 12,
+			"class_infer_steps": 40,
+			"class_negative_prompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name",
+			"class_prompt": "1girl, long hair, black hair, purple eyes, open jacket",
+			"class_token": "",
+			"instance_data_dir": "E:\\dataset\\_FallenAngel\\Anime\\Inoue Takina",
+			"instance_prompt": "[filewords]",
+			"instance_token": "",
+			"is_valid": true,
+			"n_save_sample": 1,
+			"num_class_images_per": 0,
+			"sample_seed": 420420,
+			"save_guidance_scale": 12,
+			"save_infer_steps": 40,
+			"save_sample_negative_prompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name",
+			"save_sample_prompt": "masterpiece, best quality, 1girl, [filewords]",
+			"save_sample_template": ""
+		}
+	]
+}
+```
 
 # Troubleshoot
 Adjust your total Epochs, Learning Rate and Text Encoder Scale

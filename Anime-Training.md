@@ -31,6 +31,8 @@ In this wiki, show basic steps how to train your own anime `waifu` or `harem`. S
    * [[Concepts|Anime-Training#concepts]]
 6. [[Training in Stages|Anime-Training#training-in-stages]]
    * [[TEnc + UNET|Anime-Training#TEnc--unet]]
+     * [[Two Stages|Anime-Training#two-stage]]
+     * [[Triple Stages|Anime-Training#triple-stage]]
    * [[LoRA + UNET|Anime-Training#lora--unet]]
    * [[Interleaving Training|Anime-Training#interleaving-training]]
 7. [[Generate CKPT|Anime-Training#generate-ckpt]]
@@ -437,7 +439,7 @@ For 10GB VRAM user (RTX 3080), You can train Text Encoder first, then resume tra
 With proper Text Encoder training, your **dataset** will be added into UNET rather-then replacing generic tag (eg: `1girl`)
 
 ## Triple Stage
-Involve 3 stage training to increase model quality and prevent from over-fitting
+Involve 3 stage training to increase model quality and prevent from over-fitting, its tedious work had to adjust parameter and resume training for next stage, but yield good results!
 
 * Stage 1: Text Encoder
    * Training Steps Per Image (Epochs): `20`

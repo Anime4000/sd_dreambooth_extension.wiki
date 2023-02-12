@@ -418,14 +418,14 @@ If you plan to train your model in stages, it's best to start with the smaller p
 For 10GB VRAM user (RTX 3080), You can train Text Encoder first, then resume training without Text Encoder
 
 ### Stage 1: Text Encoder
-* Training Steps Per Image (Epochs): `20` - `50`
+* Training Steps Per Image (Epochs): `20` - `35`
 * - [x] Use EMA <sup>optional</sup>
 * - [ ] Train UNET
 * Step Ratio of Text Encoder Training: `1`
 * Clip Skip: `2`
 
 ### Stage 2: UNET
-* Training Steps Per Image (Epochs): `75` - `100`
+* Training Steps Per Image (Epochs): `60` - `75`
 * - [ ] Use EMA
 * - [x] Train UNET
 * - [x] **Freeze CLIP Normalization Layers** <sup>This can prevent body parts get amputated</sup>
@@ -461,10 +461,10 @@ With proper Text Encoder training, your **dataset** will be added into UNET rath
 Involve 3 stage training to increase model quality and prevent from over-fitting:
 
 * Stage 1: Text Encoder
-   * Training Steps Per Image (Epochs): `40`
+   * Training Steps Per Image (Epochs): `20`
    * - [ ] Use EMA
    * - [ ] Train UNET
-   * - [ ] Freeze CLIP Normalization Layers
+   * - [x] Freeze CLIP Normalization Layers
    * Step Ratio of Text Encoder Training: `1`
    * Clip Skip: `2`
 
@@ -480,13 +480,13 @@ Involve 3 stage training to increase model quality and prevent from over-fitting
    * Training Steps Per Image (Epochs): `10`
    * - [ ] Use EMA
    * - [ ] Train UNET
-   * - [ ] Freeze CLIP Normalization Layers
+   * - [x] Freeze CLIP Normalization Layers
    * Step Ratio of Text Encoder Training: `1`
    * Clip Skip: `2`
 
 #### Results
-Training results on single concepts with multiple art style in stack (not interleaved)
-![riko0202 art style](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/txt2img02.png)
+Training results on 425 dataset and 21 concepts!
+![FallenAngel_1-rev10.ckpt](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/FallenAngelPreview1.png)
 
 All of this you need to find good balance of your subject!
 

@@ -649,6 +649,10 @@ Overfitting occurs when a model becomes too specific to the training data and do
 
 One way to prevent overfitting is to use a limited number of classes in the training dataset, around 2 to 10 classes, this can make the model simpler and more general, and thus less prone to overfitting.
 
+### Solution
+1. Try reduce number of tag (`[filewords]` token), manual tagging is preferred, keep under 8 tag at most.
+2. Using Class Image and set `Prior Loss Weight` around `.1` to `.5` or default `.75`
+
 ## Over-training
 Overtraining occurs when a model is trained for too long, or with too much data, and it starts to perform poorly on new, unseen data. The model has "memorized" the training data and is no longer able to generalize to new situations.
 
@@ -659,6 +663,10 @@ Another solution is to increase the learning rate. The learning rate controls ho
 You can also reduce the text encoder scale, because the text encoder is used to generate captions for the generated 3D models of people. If the text encoder is too complex, it may overtrain and produce errors and glitches.
 
 In summary, overtraining occurs when a model is trained for too long, or with too much data, and it starts to perform poorly on new, unseen data. To troubleshoot overtraining, you can use fewer number of epochs during training, increase the learning rate, or reduce the text encoder scale.
+
+### Solution
+1. Try reduce number of Epochs, less than `100` (default value)
+2. Increase Learning Rate
 
 ## Under-training
 Undertraining occurs when a model is not trained for long enough or with enough data, and it is not able to capture the patterns in the data. This can result in poor performance on the task at hand, such as producing nothing of your dataset or incomplete or wrong picture.
@@ -671,7 +679,15 @@ You also can increase the text encoder scale, because the text encoder is used t
 
 In summary, Under-training happens when a model is not trained for long enough or with enough data, and it is not able to capture the patterns in the data. To troubleshoot under-training, you can resume training for the same number of epochs, reduce the learning rate, or increase the text encoder scale.
 
+### Solution
+1. Resume training at lower epochs (`20`).
+2. Increase number of epochs, > 50.
+3. Decrease Learning Rate
+
 ## VRAM OOM
 When training deep learning models, it is important to have enough memory (VRAM) on your GPU. This is because the model needs to store all the weights and intermediate computations during the training process.
 
 Having a GPU with 12GB or more of VRAM, such as the RTX 3060 12GB, RTX 3080 12GB, RTX 4080 16GB, can help prevent issues such as out of memory (OOM) errors, under-training, over-training, and over-fitting.
+
+### Solution
+Buy new Nvidia GPU that has more than 12GB VRAM!

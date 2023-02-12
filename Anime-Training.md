@@ -507,12 +507,69 @@ Before clicking **Save Settings**, adjust your desire **Lora Weight**
 # Multi Concepts
 ![Multi Concepts](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/use_concept_list.png)
 
-As issue [#916](https://github.com/d8ahazard/sd_dreambooth_extension/pull/916), you can use **Concepts List** to train multiple concepts, this generally better control and it will train in partition.
+As issue [#916](https://github.com/d8ahazard/sd_dreambooth_extension/pull/916) has been solved, you can use **Concepts List** to train multiple concepts, this generally better control and it will train in partition.
 
-No need to do **Interleaving Dataset**
+No need to do **Interleaving Dataset** 😊
+
+## Folder Structure
+A well-organized folder structure can make it easier to manage and keep track of your dataset. By having a clear and logical arrangement of your files and folders, you can quickly find what you need and ensure that everything is in its proper place. This guide can help you establish a good folder structure, but you can also choose to disregard it if you have a different approach that works better for you.
+
+```
+[Project Name]
+   │
+   ├── [Anime]
+   │     │
+   │     ├── [nishikigi chisato]
+   │     │     │
+   │     │     ├── dataset_001.png
+   │     │     ├── dataset_001.txt
+   │     │     ⁞
+   │     │
+   │     ├── [inoue takina]
+   │     ⁞     │
+   │           ├── dataset_001.png
+   │           ├── dataset_001.txt
+   │           ⁞
+   │
+   ├── [Artwork]
+   │     │
+   │     ├── [artist style 1]
+   │     │     │
+   │     │     ├── dataset_001.png
+   │     │     ├── dataset_001.txt
+   │     │     ⁞
+   │     │
+   │     ├── [artist style 2]
+   │     ⁞     │
+   │           ├── dataset_001.png
+   │           ├── dataset_001.txt
+   │           ⁞
+   │
+   ├── [CG]
+   │     │
+   │     ├── [game 1]
+   │     │     │
+   │     │     ├── dataset_001.png
+   │     │     ├── dataset_001.txt
+   │     │     ⁞
+   │     │
+   │     ├── [game 2]
+   │     ⁞     │
+   │           ├── dataset_001.png
+   │           ├── dataset_001.txt
+   │           ⁞
+   │
+   ├── [Parts]
+   │     │
+   │     ├── [hands]
+   │     ├── [feet]
+   │
+   ⁞
+   └── project.json
+```
 
 ## JSON
-Here an example JSON file, you can add as many as possible, you get the gist how to make it.
+The following is an example of a JSON file. By using this file format, you can add as many data items as you need to train your Dreambooth Concept. The idea is to get a basic understanding of how to create and format the JSON file so that you can make use of it in your training process.
 
 ⚠️ Please [validate your JSON file](https://codebeautify.org/jsonvalidator) before using it
 

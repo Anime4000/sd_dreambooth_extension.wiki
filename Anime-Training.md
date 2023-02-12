@@ -417,48 +417,27 @@ If you plan to train your model in stages, it's best to start with the smaller p
 ## TEnc + UNET
 For 10GB VRAM user (RTX 3080), You can train Text Encoder first, then resume training without Text Encoder
 
-### Stage 1: Text Encoder
-* Training Steps Per Image (Epochs): `20` - `35`
-* - [x] Use EMA <sup>optional</sup>
-* - [ ] Train UNET
-* Step Ratio of Text Encoder Training: `1`
-* Clip Skip: `2`
+### Two Stage
+* Stage 1: Text Encoder
+   * Training Steps Per Image (Epochs): `20` - `35`
+   * - [x] Use EMA <sup>optional</sup>
+   * - [ ] Train UNET
+   * Step Ratio of Text Encoder Training: `1`
+   * Clip Skip: `2`
 
-### Stage 2: UNET
-* Training Steps Per Image (Epochs): `60` - `75`
-* - [ ] Use EMA
-* - [x] Train UNET
-* - [x] **Freeze CLIP Normalization Layers** <sup>This can prevent body parts get amputated</sup>
-* Step Ratio of Text Encoder Training: `0`
-
-### Balance Epoch Stages
-You can do balanced 100% steps for Text Encoder and UNET Epochs (100 = 25 + 75).
-
-Also can do over a little >100% for Stage 1 + Stage 2 Epochs
-* 25 + 100
-* 35 + 100
+* Stage 2: UNET
+   * Training Steps Per Image (Epochs): `60` - `75`
+   * - [ ] Use EMA
+   * - [x] Train UNET
+   * - [x] **Freeze CLIP Normalization Layers** <sup>This can prevent body parts get amputated</sup>
+   * Step Ratio of Text Encoder Training: `0`
 
 ### Training Results
 ![TEnc + EMA 25 Epochs, UNET 75 Epochs](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/TEncEMA25_UNET75.png)<br>
 With proper Text Encoder training, your **dataset** will be added into UNET rather-then replacing generic tag (eg: `1girl`)
 
-#### Settings Used
-* 10 dataset
-   * Instance Prompt: `1girl, [filewords]`<br><sup>you can omit `1girl` if generic style get replaced</sup>
-* Stage 1
-   * `25` Epochs
-   * - [x] Use EMA
-   * - [ ] Train UNET
-   * Step Ratio of Text Encoder Training: `1`
-   * Clip Skip: `2`
-* Stage 2
-   * `75` Epochs
-   * - [ ] Use EMA
-   * - [x] Train UNET
-   * Step Ratio of Text Encoder Training: `0`
-
-### Triple Stage
-Involve 3 stage training to increase model quality and prevent from over-fitting:
+## Triple Stage
+Involve 3 stage training to increase model quality and prevent from over-fitting
 
 * Stage 1: Text Encoder
    * Training Steps Per Image (Epochs): `20`
@@ -484,7 +463,7 @@ Involve 3 stage training to increase model quality and prevent from over-fitting
    * Step Ratio of Text Encoder Training: `1`
    * Clip Skip: `2`
 
-#### Results
+### Results
 Training results on 425 dataset and 21 concepts!
 ![FallenAngel_1-rev10.ckpt](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/FallenAngelPreview1.png)
 

@@ -193,12 +193,12 @@ Look around, find what is most common dress that your waifu is wearing and use i
 Arrange your tag accordingly, where most important (character name) at first tag followed by clothing, expression...
 
 ### Example
-| Character Name    | Clothing                   | Face Expression | Action        | Body Direction        | Camera          |
-|-------------------|----------------------------|-----------------|---------------|-----------------------|-----------------|
-| <sup>`gotou hitori`</sup>    | <sup>`black shirt`</sup>              | <sup>`frown`</sup>         | <sup>`standing`</sup>    | <sup>`facing away`</sup>         | <sup>`from above`</sup>    |
-| <sup>`kita ikuyo`</sup>      | <sup>`blue dress`</sup>               | <sup>`smile`</sup>         | <sup>`walking`</sup>     | <sup>`facing to the side`</sup>  | <sup>`from below`</sup>    |
-| <sup>`shiina mahiru`</sup>   | <sup>`school uniform, blazer`</sup>   | <sup>`blush`</sup>         | <sup>`lying`</sup>       | <sup>`facing viewer`</sup>       | <sup>`from behind`</sup>   |
-| <sup>`kubo nagisa`</sup>     | <sup>`school uniform, cardigan`</sup> | <sup>`blush, smile`</sup>  | <sup>`sitting`</sup>     | <sup>`facing back`</sup>  | <sup>`looking at viewer`</sup> |
+| Name            | Clothing                 | Face Expression | Action        | Body Direction        | Camera          |
+|-----------------|--------------------------|---------------  |---------------|-----------------------|-----------------|
+| gotou hitori    | black shirt              | frown           | standing      | facing away         | from above    |
+| kita ikuyo      | blue dress               | smile           | walking       | facing to the side  | from below    |
+| shiina mahiru   | school uniform, blazer   | blush           | lying         | facing viewer       | from behind   |
+| kubo nagisa     | school uniform, cardigan | blush, smile    | sitting       | facing back         | looking at viewer |
 
 ### ⚠ Generic Tag
 Avoid using generic tag (eg: `1girl`) for your waifu, it may lead to over-fitting cause other waifu become trained dataset

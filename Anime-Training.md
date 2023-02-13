@@ -200,6 +200,11 @@ Arrange your tag accordingly, where most important (character name) at first tag
 | shiina mahiru   | school uniform, blazer   | blush           | lying         | facing viewer       | from behind   |
 | kubo nagisa     | school uniform, cardigan | blush, smile    | sitting       | facing back         | looking at viewer |
 
+### ⚠ Character Recognition
+When preparing a dataset for Dreambooth training, you can choose to omit certain information about the characters such as their hair color, eye color, and default clothing. Instead, you only need to include the anime name and background in the dataset.
+
+During inference (txt2img), you simply provide the anime name in the prompt and the model will generate the correct eye color, hair color, etc. based on what it learned during training. This makes the process of generating images more efficient and streamlined, as you don't need to specify every detail about the characters in the prompt.
+
 ### ⚠ Generic Tag
 Avoid using generic tag (eg: `1girl`) for your waifu, it may lead to over-fitting cause other waifu become trained dataset
 

@@ -208,36 +208,22 @@ Anime Stable Diffusion model doesn't understand Left and Right, mind that since 
 <sup>It's possible to introduce own prompt for `left` and `right`, this training will be a big project and many hours of troubleshooting</sup>
 
 ### Common Tag
+|       |Camera     |Body Direction    |Face/Head          |
+|-------|-----------|------------------|-------------------|
+|⬆️     |from above |facing up         |looking up         |
+|⬇️     |from below |facing down       |looking down       |
+|behind |from behind|                  |                   |
+|side   |from side  |facing to the side|looking to the side|
+|back   |           |facing back       |looking back       |
+|another|           |facing another    |looking at another |
+|camera |           |facing viewer     |looking at viewer  |
+
 * **Face Expression**
 	* `smile`
 	* `open mouth`
 	* `naughty face`
 	* `frown`
 	* `happy`
-
-* **Camera Angle**
-	* `from above`
-	* `from below`
-	* `from behind`
-	* `from side`
-
-* **Body Direction**
-	* `facing viewer`
-	* `facing away`
-	* `facing another`
-	* `facing to the side`
-	* `facing up`
-	* `facing down`
-	* `facing back`
-
-* **Looking at (Face/Head Direction)**
-	* `looking at viewer`
-	* `looking back`
-	* `looking at another`
-	* `looking to the side`
-	* `looking away`
-	* `looking up`
-	* `looking down`
 
 * **Activity**
 	* `holding phone`

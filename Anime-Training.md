@@ -619,6 +619,8 @@ Adjust your total Epochs, Learning Rate and Text Encoder Scale
 * Class Images Per Instance Image: `1` - `10`
 
 ## Over-fitting
+![Example of Over Fitting](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/over-fitting.png)
+
 Overfitting occurs when a model becomes too specific to the training data and does not generalize well to new data.
 
 One way to prevent overfitting is to use a limited number of classes in the training dataset, around 2 to 10 classes, this can make the model simpler and more general, and thus less prone to overfitting.
@@ -628,6 +630,8 @@ One way to prevent overfitting is to use a limited number of classes in the trai
 2. Using Class Image and set `Prior Loss Weight` around `.1` to `.5` or default `.75`
 
 ## Over-training
+![Example of Over Training](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/over-training.png)
+
 Overtraining occurs when a model is trained for too long, or with too much data, and it starts to perform poorly on new, unseen data. The model has "memorized" the training data and is no longer able to generalize to new situations.
 
 To troubleshoot overtraining, one solution is to use fewer number of epochs during training. An epoch is one complete pass through the entire training dataset. If you use too many epochs, the model may start to memorize the training data rather than learn the underlying patterns.

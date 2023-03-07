@@ -425,7 +425,7 @@ In this stage, the Text Encoder is trained for an additional 10 epochs while kee
 | Option                              | Stage 1 | Stage 2 | Stage 3 |
 |-------------------------------------|---------|---------|---------|
 | Training Steps Per Image (Epochs)   | 20      | 60      | 10 |
-| User EMA                            | ❌      | ❌       | ❌ |
+| Use EMA                             | ❌      | ❌       | ❌ |
 | Train UNET                          | ❌      | ✔️       | ❌ |
 | Freeze CLIP Normalization Layers    | ✔️      | ✔️       | ✔️ |
 | Step Ratio of Text Encoder Training | 1       | 0       | 1 |

@@ -427,10 +427,11 @@ In this stage, the Text Encoder is trained for an additional 10 epochs while kee
 | Training Steps Per Image (Epochs)   | 20      | 60      | 10 |
 | Use EMA                             | ❌      | ❌       | ❌ |
 | Train UNET                          | ❌      | ✔️       | ❌ |
-| Freeze CLIP Normalization Layers    | ✔️      | ✔️       | ✔️ |
 | Step Ratio of Text Encoder Training | 1       | 0       | 1 |
+| Freeze CLIP Normalization Layers    | ✔️      | ✔️       | ✔️ |
+| Clip Skip                           | 2       | 1       | 1 |
+| AdamW Weight Decay                  | 0       | 0.01    | 0.01 |
 | Strict Tokens                       | ✔️      | ✔️       | ✔️ |
-| Clip Skip                           | 2       | 2       | 2 |
 
 ### Results (Two Stage, Text Encoder EMA)
 ![TEnc + EMA 25 Epochs, UNET 75 Epochs](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/TEncEMA25_UNET75.png)<br>

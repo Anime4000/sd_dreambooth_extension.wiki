@@ -429,6 +429,7 @@ In this stage, the Text Encoder is trained for an additional 10 epochs while kee
 | Train UNET                          | ❌      | ✔️       | ❌ |
 | Freeze CLIP Normalization Layers    | ✔️      | ✔️       | ✔️ |
 | Step Ratio of Text Encoder Training | 1       | 0       | 1 |
+| Strict Tokens                       | ✔️      | ✔️       | ✔️ |
 | Clip Skip                           | 2       | 2       | 2 |
 
 ### Results (Two Stage, Text Encoder EMA)

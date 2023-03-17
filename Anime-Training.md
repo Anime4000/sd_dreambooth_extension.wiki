@@ -177,8 +177,22 @@ Make sure no bad dataset, having one will cause your final model produce bad res
 ⚠ Always remove bad drawing from dataset!
 
 ### RAW Screencaps vs R-ESRGAN 4x+ Anime6B
-![Jagged Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged.png)
-![Smooth Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged-fix.png)<br>
+<table>
+<tbody>
+<tr>
+<td align="center" colspan="2">Versus</td>
+</tr>
+<tr>
+<td align="center">RAW</td>
+<td align="center">R-ESRGAN 4x+ Anime6B (1X)</td>
+</tr>
+<tr>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged.png"></td>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged-fix.png"></td>
+</tr>
+</tbody>
+</table>
+
 ⚠ Always preprocess your dataset, especially **screencaps**
 
 ## Stitches

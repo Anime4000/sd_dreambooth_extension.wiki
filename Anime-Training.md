@@ -366,12 +366,12 @@ Eyes drawn with the top eyelid slanting inwards. This usually produces a strong,
 </tr>
 <tr>
 <td align="center"><code>sabine</code></td>
-<td align="center"><code>yamada ryou</code></td>
+<td align="center"><code>hiiragi kagami</code></td>
 <td align="center"><code>akame</code></td>
 </tr>
 <tr>
 <td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/tsurime/sabine.png" alt=""></td>
-<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/tsurime/yamada_ryou.png" alt=""></td>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/tsurime/hiiragi_kagami.png" alt=""></td>
 <td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/tsurime/akame.png" alt=""></td>
 </tr>
 </tbody>

@@ -25,10 +25,12 @@ Further discussion regarding Dreambooth Anime Training, [click here](https://git
      * [[Bad|Anime-Training#no]]
    * [[Stitches|Anime-Training#Stitches]]
    * [[Example Bad Dataset|Anime-Training#example-bad-dataset]]
-3. [[Tagging|Anime-Training#tagging]]
+3. [[Style|Anime-Training#style]]
+   * [[Eye Style|Anime-Training#eye-style]]
+   * [[Art Style|Anime-Training#art-style]]
+4. [[Tagging|Anime-Training#tagging]]
    * [[Example|Anime-Training#example]]
    * [[Dataset Tag Editor|Anime-Training#dataset-tag-editor]]
-4. [[Character vs Art Style|Anime-Training#character-vs-art-style]]
 5. [[Training|Anime-Training#training]]
    * [[Create Model|Anime-Training#create-model]]
    * [[Settings|Anime-Training#settings]]
@@ -252,6 +254,132 @@ You can do this `standing, facing away, looking at viewer` to make anime charact
 
 More tag can be found at [Danbooru](https://danbooru.donmai.us/tags)
 
+# Style
+## Style Eye
+For the best `[filewords]` for prompting later on is `character name, artist name, eye style`, where user can use any combination and any style.
+
+### Default
+⚠️ Default eye style which is no need to mention on `[filewords]`
+<table>
+<tbody>
+<tr>
+<td colspan="6" align="center">default</td>
+</tr>
+<tr>
+<td colspan="1" align="center"><code>saitou yoshiko</code></td>
+<td colspan="1" align="center"><code>hanekoto</code></td>
+<td colspan="3" align="center"></td>
+<td colspan="1" align="center"><code>bekkankou</code></td>
+</tr>
+<tr>
+<td align="center"><code>kubo nagisa</code></td>
+<td align="center"><code>shiina mahiru</code></td>
+<td align="center"><code>inoue takina</code></td>
+<td align="center"><code>yamano mitsuha</code></td>
+<td align="center"><code>sabine</code></td>
+<td align="center"><code>sendou erika</code></td>
+</tr>
+<tr>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/default/kubo_nagisa.png" alt=""></td>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/default/shiina_mahiru.png" alt=""></td>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/default/inoue_takina.png" alt=""></td>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/default/yamano_mitsuha.png" alt=""></td>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/default/sabine.png" alt=""></td>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/default/sendou%20erika.png" alt=""></td>
+</tr>
+</tbody>
+</table>
+
+### `tareme`
+Eyes drawn with the top eyelid slanted outwards, to the point where the outer corner of the eye is much lower than the inner corner.
+This usually produces a weak, gentle look and is generally given to characters with soft personalities (naturally, exceptions exist).
+<table>
+<tbody>
+<tr>
+<td colspan="6" align="center"><code>tareme</code></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><code>arawi keiichi</code></td>
+<td colspan="2" align="center"><code>nekotofu</code></td>
+<td colspan="2" align="center"><code>hamazi aki</code></td>
+</tr>
+<tr>
+<td align="center"><code>naganohara mio</code></td>
+<td align="center"><code>aioi yuuko</code></td>
+<td align="center"><code>oyama mihari</code></td>
+<td align="center"><code>oyama mahiro</code></td>
+<td align="center"><code>gotou hitori</code></td>
+<td align="center"><code>ijichi nijika</code></td>
+</tr>
+<tr>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/tareme/naganohara_mio.png" alt="naganohara_mio"></td>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/tareme/aioi_yuuko.png" alt="aioi_yuuko"></td>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/tareme/oyama_mihari.png" alt="oyama_mihari"></td>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/tareme/oyama_mahiro.png" alt="oyama_mahiro"></td>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/tareme/gotou_hitori.png" alt="gotou_hitori"></td>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/tareme/ijichi_nijika.png" alt="ijichi_nijika"></td>
+</tr>
+</tbody>
+</table>
+
+### `jitome`
+When the top of the eye is drawn with a flat line. Used to effect listlessness, apathy, or a `bored`, `expressionless`, scornful, or smug face.
+
+<table>
+<tbody>
+<tr>
+<td colspan="4" align="center"><code>jitome</code></td>
+</tr>
+<tr>
+<td align="center"><code>arawi keiichi</code></td>
+<td align="center"><code>hamazi aki</code></td>
+<td align="center"><code>nekotofu</code></td>
+<td align="center">&nbsp;</td>
+</tr>
+<tr>
+<td align="center"><code>minakami mai</code></td>
+<td align="center"><code>ijichi seika</code></td>
+<td align="center"><code>oyama mahiro</code></td>
+<td align="center"><code>nishikigi chisato</code></td>
+</tr>
+<tr>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/jitome/minakami_mai.png" alt=""></td>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/jitome/ijichi_seika.png" alt=""></td>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/jitome/oyama_mahiro.png" alt=""></td>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/jitome/nishikigi_chisato.png" alt=""></td>
+</tr>
+</tbody>
+</table>
+
+### `tsurime`
+Eyes drawn with the top eyelid slanting inwards. This usually produces a strong, piercing look and is generally given to characters with forceful personalities (naturally, exceptions exist).
+
+<table>
+<tbody>
+<tr>
+<td colspan="4" align="center"><code>tsurime</code></td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"><code>hamazi aki</code></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center"><code>sabine</code></td>
+<td align="center"><code>yamada ryou</code></td>
+<td align="center"><code>akame</code></td>
+</tr>
+<tr>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/tsurime/sabine.png" alt=""></td>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/tsurime/yamada_ryou.png" alt=""></td>
+<td><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/eye/tsurime/akame.png" alt=""></td>
+</tr>
+</tbody>
+</table>
+
+## Art Style
+To make character have different style, simply gather one style (same art style) with different charcter face, eyes colour, hair style, hair colour, clothing. Then `[filewords]` should describe every detail such as `artist name, long hair, blonde hair, red eyes, smile, standing`.
+
 ## Dataset Tag Editor
 Use Dataset Tag Editor to speed up tagging process, first step to add character name `gotou hitori`<br>
 ![DSTE](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/DatasetTagEditor1.png)
@@ -269,38 +397,6 @@ Now, manually identify your waifu via **Edit Caption of Selected Image**, if wai
 ### Save Tagging
 After you done, click **Save all changes** Each picture will have text file along side:<br>
 ![FileExplorer](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset%20gotou%20hitori.png)
-
-# Character vs Art Style
-[![Char x Style](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/xyz_grid-0000-1748073161.jpg)](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/xyz_grid-0000-1748073161.png)
-
-## Character
-![Char X Art 1](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/char-x-art1.png)
-
-For Stable Diffusion recognized your character, make sure use:
-1. **Same**
-	* **Character**
-	* **Art Style**
-	* `[filewords]` tag just character name followed by additional tag
-2. **Different**
-	* **Face Expression**
-	* **Background**
-	* **Everything**
-
-## Art Style
-![Char X Art 2](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/char-x-art2.png)
-
-For Stable Diffusion recognized your art style, makes sure: 
-1. **Same Art Style**
-	* `[filewords]` tag just artist name is sufficient
-2. **Different**
-	* **Character**
-	* **Face Expression**
-	* **Background**
-	* **Everything**
-
-## Default
-⚠ It's possible to change default art style by adding `1girl` or `1boy` before `artist name`, example: `1girl, myowa`<br>
-⚠ It's possible to mix and match multiple art style into new one, simply use `1girl` without artist name
 
 # Training
 Once you satisfy with your tag, can begin training of your favorite waifu!

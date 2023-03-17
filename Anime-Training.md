@@ -169,13 +169,13 @@ Character too close will cause your model lose variation!<br>
 Make sure no bad dataset, having one will cause your final model produce bad results
 
 ### Bad Finger
-![finger ded](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/z_bad%20art%201.png)
-![finger bad](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/z_bad%20art%202.png)
+![finger ded](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/z_bad%20art%201.png)<br>
+![finger bad](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/z_bad%20art%202.png)<br>
 ⚠ Always remove bad drawing from dataset!
 
 ### RAW Screencaps vs R-ESRGAN 4x+ Anime6B
-![Jagged Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged.png)
-![Smooth Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged-fix.png)
+![Jagged Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged.png)<br>
+![Smooth Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged-fix.png)<br>
 ⚠ Always preprocess your dataset, especially **screencaps**
 
 ## Stitches
@@ -186,6 +186,19 @@ Avoid to have splitting frame, instead try to merge it with gradient to make it 
 ![stitches_mahiru](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/stitches_mahiru-blender.png)
 
 ⚠️ This way, Dreambooth able to understand whole character it's uniform, clothes, dress, skirt, etc. Merging become one is highly recommended!
+
+## Colour Correction
+Most raw screencaps are not ideal for training purposes, so it's recommended to manually check each image and apply Auto Level, Auto Contrast, or both. This will help improve the clarity and distinction between the subject and the background, making the images more suitable for training.
+
+### Raw
+![Raw Screencaps](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/XnConvert/XnConvert%20AutoLevelCons%20(2).png)
+![Raw Screencaps](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/XnConvert/XnConvert%20%20AutoCons%20(2).png)
+
+### Auto Level & Contrast
+![Processed Screencaps](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/XnConvert/XnConvert%20AutoLevelCons%20(1).png)
+
+### Auto Contrast
+![Processed Screencaps](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/XnConvert/XnConvert%20%20AutoCons%20(1).png)
 
 # Tagging
 This very important step, you need describe each picture what is that, manual tagging is preferred, you can use automatic DeepDanbooru or Waifu Tagger, however automatic tagging can lead to false positive

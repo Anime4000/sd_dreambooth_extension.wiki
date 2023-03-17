@@ -255,7 +255,7 @@ You can do this `standing, facing away, looking at viewer` to make anime charact
 More tag can be found at [Danbooru](https://danbooru.donmai.us/tags)
 
 # Style
-## Style Eye
+## Eye Style
 For the best `[filewords]` for prompting later on is `character name, artist name, eye style`, where user can use any combination and any style.
 
 ### Default

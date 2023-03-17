@@ -122,16 +122,14 @@ Use [XnConvert](https://www.xnview.com/en/xnconvert/#downloads) to properly down
 ## Crop
 With Image Bucket, you can skip this step, let Image Bucket pick, resize and crop automatically. If you not confident with Image Bucket, you can still manually crop by your self.
 
-### Common Resolution
-| 512     | 1920x1080 |
+### Valid Resolution
+| 512     | 1080p     |
 |---------|-----------|
+| 512x512 | 1080x1080 |
 | 448x512 | 945x1080 |
 | 384x512 | 810x1080 |
 | 320x512 | 675x1080 |
 | 256x512 | 540x1080 |
-| 192x512 | 405x1080 |
-| 128x512 | 270x1080 |
-|  64x512 | 135x1080 |
 
 After down scale to 512 pixel width or height. Upload to [BIRME](https://www.birme.net/?target_width=512&target_height=512) and crop to your subject.
 

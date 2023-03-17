@@ -380,6 +380,12 @@ Eyes drawn with the top eyelid slanting inwards. This usually produces a strong,
 ## Art Style
 To make character have different style, simply gather one style (same art style) with different charcter face, eyes colour, hair style, hair colour, clothing. Then `[filewords]` should describe every detail such as `artist name, long hair, blonde hair, red eyes, smile, standing`.
 
+| example     | artist name | hair length | hair colour | eye colour |
+|-------------|-------------|-------------|-------------|------------|
+| ![bekkankou1](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou%20001.png) | bekkankou   | long hair   | pink  hair  | red  eyes  |
+| ![bekkankou2](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou%20002.png) | bekkankou   | long hair   | brown hair  | green eyes |
+| ![bekkankou3](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou%20003.png) | bekkankou   | long hair   | blonde hair | blue eyes  |
+
 ## Dataset Tag Editor
 Use Dataset Tag Editor to speed up tagging process, first step to add character name `gotou hitori`<br>
 ![DSTE](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/DatasetTagEditor1.png)

@@ -4,8 +4,6 @@ In this wiki, show basic steps how to train your own anime `waifu` or `harem`.
 
 Still in WIP and many thing need to update, test, and experiment.
 
-Further discussion regarding Dreambooth Anime Training, [click here](https://github.com/Anime4000/sd_dreambooth_extension/discussions)
-
 ## Table of Content
 1. [[Prerequisite|Anime-Training#prerequisite]]
    * [[Software|Anime-Training#software]]

@@ -123,13 +123,15 @@ Use [XnConvert](https://www.xnview.com/en/xnconvert/#downloads) to properly down
 With Image Bucket, you can skip this step, let Image Bucket pick, resize and crop automatically. If you not confident with Image Bucket, you can still manually crop by your self.
 
 ### Valid Resolution
-| 512     | 1080p     |
-|---------|-----------|
-| 512x512 | 1080x1080 |
-| 448x512 | 945x1080 |
-| 384x512 | 810x1080 |
-| 320x512 | 675x1080 |
-| 256x512 | 540x1080 |
+To accelerate training and improve training quality, it is recommended to tightly crop your dataset subject. By cropping out extraneous information from your images, your model can focus on learning the important features of the subject and reduce the amount of noise in the data. This can result in faster and more accurate training, as well as more robust models that are better able to generalize to new data.
+
+| Ratio | 512     | 1080p     |
+|-------|---------|-----------|
+| 1:1   | 512x512 | [1080x1080](https://www.birme.net/?target_width=1080&target_height=1080) |
+| 7:8   | 448x512 | [945x1080](https://www.birme.net/?target_width=945&target_height=1080) |
+| 3:4   | 384x512 | [810x1080](https://www.birme.net/?target_width=810&target_height=1080) |
+| 5:8   | 320x512 | [675x1080](https://www.birme.net/?target_width=675&target_height=1080) |
+| 1:2   | 256x512 | [540x1080](https://www.birme.net/?target_width=540&target_height=1080) |
 
 After down scale to 512 pixel width or height. Upload to [BIRME](https://www.birme.net/?target_width=512&target_height=512) and crop to your subject.
 

@@ -22,6 +22,7 @@ Still in WIP and many thing need to update, test, and experiment.
      * [[Acceptable|Anime-Training#acceptable-1]]
      * [[Bad|Anime-Training#no]]
    * [[Stitches|Anime-Training#Stitches]]
+   * [[Colour Correction|Anime-Training#colour-correction]]
    * [[Example Bad Dataset|Anime-Training#example-bad-dataset]]
 3. [[Style|Anime-Training#style]]
    * [[Eye Style|Anime-Training#eye-style]]

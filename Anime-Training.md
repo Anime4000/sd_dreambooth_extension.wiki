@@ -417,7 +417,7 @@ With trained model, to apply art style just simply invoke artist name like this 
 </tr>
 </tbody>
 </table>
-*This visualization helps illustrate how Dreambooth is used for training and Stable Diffusion is used for inference. Together, these tools help the model understand the prompt and generate outputs that match it.*
+__This visualization helps illustrate how Dreambooth is used for training and Stable Diffusion is used for inference. Together, these tools help the model understand the prompt and generate outputs that match it.__
 
 ## Dataset Tag Editor
 Use Dataset Tag Editor to speed up tagging process, first step to add character name `gotou hitori`<br>
@@ -610,7 +610,7 @@ For 10GB VRAM user (RTX 3080), You can train Text Encoder first, then resume tra
 <td align="center" colspan="2">✅</td>
 </tr>
 <tr>
-  <td colspan="3"><b>Testing</b></td>
+  <td align="center" colspan="3"><b>Testing Tab</b></td>
 </tr>
 <tr>
 <td>Deterministic</td>

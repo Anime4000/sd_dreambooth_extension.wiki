@@ -378,7 +378,9 @@ Eyes drawn with the top eyelid slanting inwards. This usually produces a strong,
 </table>
 
 ## Art Style
-To make character have different style, simply gather one style (same art style) with different charcter face, eyes colour, hair style, hair colour, clothing. Then `[filewords]` should describe every detail such as `artist name, long hair, blonde hair, red eyes, smile, standing`.
+To make character have different style, simply gather one style (same art style) with different charcter face, eyes colour, hair style, hair colour, clothing.
+
+Then `[filewords]` should describe every detail such as `artist name, long hair, blonde hair, red eyes, smile, standing`.
 
 | example     | artist name | hair length | hair colour | eye colour |
 |-------------|-------------|-------------|-------------|------------|

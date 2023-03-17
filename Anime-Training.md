@@ -234,20 +234,6 @@ Anime Stable Diffusion model doesn't understand Left and Right, mind that since 
 |another|           |facing another    |looking at another |
 |camera |           |facing viewer     |looking at viewer  |
 
-* **Face Expression**
-	* `smile`
-	* `open mouth`
-	* `naughty face`
-	* `frown`
-	* `happy`
-
-* **Activity**
-	* `holding phone`
-	* `holding food`
-	* `walking`
-	* `standing`, `lying`
-	* `waving`
-
 You can do this `standing, facing away, looking at viewer` to make anime character body away while head look at you
 
 More tag can be found at [Danbooru](https://danbooru.donmai.us/tags)
@@ -385,6 +371,30 @@ To avoid bias and improve the model's ability to generalize, it's important to e
 | ![bekkankou1](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou_001.png) | bekkankou   | long hair   | purple hair  | purple eyes  |
 | ![bekkankou2](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou_002.png) | bekkankou   | long hair   | brown hair  | green eyes |
 | ![bekkankou3](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou_003.png) | bekkankou   | long hair   | blonde hair | blue eyes  |
+
+### Invoking Art Style
+With trained model, to apply art style just simply invoke artist name like this in **txt2img**
+#### Syntax
+`masterpiece, best quality, highres, game cg, <artist name>, 1girl, <char name>, cherry blossoms, petals, flying petals, wind, upper body`
+#### Example
+`masterpiece, best quality, highres, game cg, bekkankou, 1girl, sabine, cherry blossoms, petals, flying petals, wind, upper body`
+#### Results
+<table>
+<tbody>
+<tr>
+<td align="center">bekkankou</td>
+<td align="center">sabine</td>
+</tr>
+<tr>
+<td align="center"><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou_003.png"><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou_002.png"><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou_001.png"></td>
+<td align="center"><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/sabine.png" alt=""></td>
+</tr>
+<tr>
+<td align="center" colspan="2"><img src="https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/results/002.png" alt="txt2img results"></td>
+</tr>
+</tbody>
+</table>
+*This visualization helps illustrate how Dreambooth is used for training and Stable Diffusion is used for inference. Together, these tools help the model understand the prompt and generate outputs that match it.*
 
 ## Dataset Tag Editor
 Use Dataset Tag Editor to speed up tagging process, first step to add character name `gotou hitori`<br>

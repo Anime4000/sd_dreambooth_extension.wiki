@@ -171,12 +171,14 @@ Character too close will cause your model lose variation!<br>
 ## Bad Dataset
 Make sure no bad dataset, having one will cause your final model produce bad results
 
-### Bad Finger
-![finger ded](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/z_bad%20art%201.png)<br>
+### Finger
+![finger ded](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/z_bad%20art%201.png)
+
+### Too Small
 ![finger bad](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/z_bad%20art%202.png)<br>
 ⚠ Always remove bad drawing from dataset!
 
-### RAW Screencaps vs R-ESRGAN 4x+ Anime6B
+### Comparison RAW vs Processed
 <table>
 <tbody>
 <tr>

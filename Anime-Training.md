@@ -137,6 +137,7 @@ To accelerate training and improve training quality, it is recommended to tightl
 | 3:4   | 384x512 | [810x1080](https://www.birme.net/?target_width=810&target_height=1080) |
 | 5:8   | 320x512 | [675x1080](https://www.birme.net/?target_width=675&target_height=1080) |
 | 1:2   | 256x512 | [540x1080](https://www.birme.net/?target_width=540&target_height=1080) |
+
 _These crop ratios are for vertical/portrait images and are optimized for the common 1080p resolution used in screencaps._
 
 ### NOTE
@@ -147,13 +148,13 @@ BIRME downscale using **Nearest Neighbor Algorithm** will cause your picture no 
 
 ### Good Cropping
 Waifu is focused and blur background<br>
-![other char background blured](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_OK1.png)
+![other char background blured](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_OK1.png)<br>
 Tightly Cropping 810x1080 (384x512)<br>
 ![BIRME FIT](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_FIT1.png)
 
 ### Acceptable
 Other character have < 5% in the crop area, try make this few in dataset, it's better crop fit to reduce noise and unwanted data<br>
-![OK MAYBE](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_OK2.png)
+![OK MAYBE](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_OK2.png)<br>
 ![50-50](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_OK3.png)
 
 ### NO!

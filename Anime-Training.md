@@ -125,7 +125,7 @@ Use [XnConvert](https://www.xnview.com/en/xnconvert/#downloads) to properly down
 ![Height](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/XnConvert%20CropW.png)
 
 ## Crop
-With Image Bucket, you can skip this step, let Image Bucket pick, resize and crop automatically. If you not confident with Image Bucket, you can still manually crop by your self.
+With Image Bucket, you can skip this step, let ImageBucket pick, resize and crop automatically. If you not confident with Image Bucket, you can still manually crop by your self.
 
 ### Valid Resolution
 To accelerate training and improve training quality, it is recommended to tightly crop your dataset subject. By cropping out extraneous information from your images, your model can focus on learning the important features of the subject and reduce the amount of noise in the data. This can result in faster and more accurate training, as well as more robust models that are better able to generalize to new data.
@@ -137,19 +137,22 @@ To accelerate training and improve training quality, it is recommended to tightl
 | 3:4   | 384x512 | [810x1080](https://www.birme.net/?target_width=810&target_height=1080) |
 | 5:8   | 320x512 | [675x1080](https://www.birme.net/?target_width=675&target_height=1080) |
 | 1:2   | 256x512 | [540x1080](https://www.birme.net/?target_width=540&target_height=1080) |
-
-After down scale to 512 pixel width or height. Upload to [BIRME](https://www.birme.net/?target_width=512&target_height=512) and crop to your subject.
+_These crop ratios are for vertical/portrait images and are optimized for the common 1080p resolution used in screencaps._
 
 ### NOTE
 BIRME downscale using **Nearest Neighbor Algorithm** will cause your picture no longer anti-aliased,<br>always downscale with XnConvert: 
 ![XnConvert vs BRIME](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/XnConvertVsBRIME.png)
 
+⚠️ If you prefer, you can skip the downscaling step and use the original resolution of your images. The ImageBucket Latent algorithm can downscale the images for you while maintaining high quality.
+
 ### Good Cropping
 Waifu is focused and blur background<br>
 ![other char background blured](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_OK1.png)
+Tightly Cropping 810x1080 (384x512)<br>
+![BIRME FIT](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_FIT1.png)
 
 ### Acceptable
-Other character have < 5% in the crop area, try make this few in dataset<br>
+Other character have < 5% in the crop area, try make this few in dataset, it's better crop fit to reduce noise and unwanted data<br>
 ![OK MAYBE](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_OK2.png)
 ![50-50](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_OK3.png)
 
@@ -161,6 +164,19 @@ Other character too visible in the crop area<br>
 Character too close will cause your model lose variation!<br>
 ![Close-up](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/BIRME_NO3.png)
 
+## Bad Dataset
+Make sure no bad dataset, having one will cause your final model produce bad results
+
+### Bad Finger
+![finger ded](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/z_bad%20art%201.png)
+![finger bad](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/z_bad%20art%202.png)
+⚠ Always remove bad drawing from dataset!
+
+### RAW Screencaps vs R-ESRGAN 4x+ Anime6B
+![Jagged Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged.png)
+![Smooth Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged-fix.png)
+⚠ Always preprocess your dataset, especially **screencaps**
+
 ## Stitches
 Try get many full body as possible, if source image from a screenshot, stitches related image like this:
 ![stitches_nagisa](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/stitches_nagisa.png)
@@ -169,23 +185,6 @@ Avoid to have splitting frame, instead try to merge it with gradient to make it 
 ![stitches_mahiru](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/stitches_mahiru-blender.png)
 
 ⚠️ This way, Dreambooth able to understand whole character it's uniform, clothes, dress, skirt, etc. Merging become one is highly recommended!
-
-## Bad Dataset
-Make sure no bad dataset, having one will cause your final model produce bad results
-
-### Bad Finger
-![finger ded](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/z_bad%20art%201.png)
-![finger bad](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/z_bad%20art%202.png)
-
-⚠ Always remove bad drawing from dataset!
-
-### RAW vs R-ESRGAN 4x+ Anime6B
-![Jagged Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged.png)
-![Smooth Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged-fix.png)
-### Bad Results
-![hitori gotou bad set](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_bad.png)
-
-⚠ Always preprocess your dataset, especially **screencap**
 
 # Tagging
 This very important step, you need describe each picture what is that, manual tagging is preferred, you can use automatic DeepDanbooru or Waifu Tagger, however automatic tagging can lead to false positive

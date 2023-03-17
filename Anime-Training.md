@@ -361,8 +361,8 @@ Eyes drawn with the top eyelid slanting inwards. This usually produces a strong,
 </tr>
 <tr>
 <td align="center"></td>
-<td align="center"><code>hamazi aki</code></td>
-<td align="center"></td>
+<td align="center"><code>yoshimizu kagami</code></td>
+<td align="center"><code>tashiro tetsuya</code></td>
 </tr>
 <tr>
 <td align="center"><code>sabine</code></td>
@@ -384,9 +384,9 @@ Then `[filewords]` should describe every detail such as `artist name, long hair,
 
 | example     | artist name | hair length | hair colour | eye colour |
 |-------------|-------------|-------------|-------------|------------|
-| ![bekkankou1](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou%20001.png) | bekkankou   | long hair   | pink  hair  | red  eyes  |
-| ![bekkankou2](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou%20002.png) | bekkankou   | long hair   | brown hair  | green eyes |
-| ![bekkankou3](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou%20003.png) | bekkankou   | long hair   | blonde hair | blue eyes  |
+| ![bekkankou1](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou_001.png) | bekkankou   | long hair   | pink  hair  | red  eyes  |
+| ![bekkankou2](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou_002.png) | bekkankou   | long hair   | brown hair  | green eyes |
+| ![bekkankou3](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou_003.png) | bekkankou   | long hair   | blonde hair | blue eyes  |
 
 ## Dataset Tag Editor
 Use Dataset Tag Editor to speed up tagging process, first step to add character name `gotou hitori`<br>

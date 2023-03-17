@@ -177,7 +177,7 @@ Make sure no bad dataset, having one will cause your final model produce bad res
 ⚠ Always remove bad drawing from dataset!
 
 ### RAW Screencaps vs R-ESRGAN 4x+ Anime6B
-![Jagged Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged.png)<br>
+![Jagged Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged.png)
 ![Smooth Dataset](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/dataset_jagged-fix.png)<br>
 ⚠ Always preprocess your dataset, especially **screencaps**
 
@@ -202,6 +202,8 @@ Most raw screencaps are not ideal for training purposes, so it's recommended to 
 
 ### Auto Contrast
 ![Processed Screencaps](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/XnConvert/XnConvert%20%20AutoCons%20(1).png)
+
+ℹ️ You can **mix images** that have been processed with Auto Level and/or Auto Contrast with raw images in your dataset. This can help Dreambooth learn how to reproduce colours accurately during inference.
 
 # Tagging
 This very important step, you need describe each picture what is that, manual tagging is preferred, you can use automatic DeepDanbooru or Waifu Tagger, however automatic tagging can lead to false positive

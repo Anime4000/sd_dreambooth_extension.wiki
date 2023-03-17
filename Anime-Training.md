@@ -378,13 +378,13 @@ Eyes drawn with the top eyelid slanting inwards. This usually produces a strong,
 </table>
 
 ## Art Style
-To make character have different style, simply gather one style (same art style) with different charcter face, eyes colour, hair style, hair colour, clothing.
+Ensure that the artist's name and the art style remain the same throughout your dataset. This will help your model learn to recognize and reproduce the specific characteristics of that style.
 
-Then `[filewords]` should describe every detail such as `artist name, long hair, blonde hair, red eyes, smile, standing`.
+To avoid bias and improve the model's ability to generalize, it's important to ensure that characters in your dataset are distinct from one another. If there are multiple images of the same character, try interleaving them with images of other characters to provide a more diverse set of examples for your model to learn from.
 
 | example     | artist name | hair length | hair colour | eye colour |
 |-------------|-------------|-------------|-------------|------------|
-| ![bekkankou1](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou_001.png) | bekkankou   | long hair   | pink  hair  | red  eyes  |
+| ![bekkankou1](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou_001.png) | bekkankou   | long hair   | purple hair  | purple eyes  |
 | ![bekkankou2](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou_002.png) | bekkankou   | long hair   | brown hair  | green eyes |
 | ![bekkankou3](https://github.com/Anime4000/anime4000.github.io/raw/master/images/dreambooth/artstyle/bekkankou_003.png) | bekkankou   | long hair   | blonde hair | blue eyes  |
 

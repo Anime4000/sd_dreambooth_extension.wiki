@@ -63,6 +63,8 @@ Still in WIP and many thing need to update, test, and experiment.
 
 Dreambooth training requires a lot of memory. Linux does not support using a technology called [Nvidia TurboCache](https://en.wikipedia.org/wiki/TurboCache), which allows using system RAM as a memory buffer for graphics. However, CUDA is able to use ~99% of the VRAM.
 
+Training on 10GB VRAM is only works on Windows 10+
+
 # Dataset
 Similar to [ELI5 Training](ELI5-Training#1-create-a-dataset) with different tweaks
 

@@ -55,7 +55,7 @@ Still in WIP and many thing need to update, test, and experiment.
 1. Decent multi-core CPU (High GHz 4-core minimum)
 2. 16GB RAM
 3. Modern Nvidia GPU
-4. 10GB VRAM
+4. 10GB VRAM (Windows)
     * 8GB VRAM must use LoRA!
 
 # Limitation
@@ -63,7 +63,13 @@ Still in WIP and many thing need to update, test, and experiment.
 
 Dreambooth training requires a lot of memory. Linux does not support using a technology called [Nvidia TurboCache](https://en.wikipedia.org/wiki/TurboCache), which allows using system RAM as a memory buffer for graphics. However, CUDA is able to use ~99% of the VRAM.
 
-Training on 10GB VRAM is only works on Windows 10+
+## 10GB VRAM
+* Training on 10GB VRAM is only works on Windows 10+
+* Linux users must use LoRA or modify Kernel Mode Set (KMS) to offload some VRAM to System RAM just like Windows.
+   * Try kill DE to save some VRAM and run via SSH
+
+## 8GB VRAM
+⚠️ Must use LoRA to train!
 
 # Dataset
 Similar to [ELI5 Training](ELI5-Training#1-create-a-dataset) with different tweaks
